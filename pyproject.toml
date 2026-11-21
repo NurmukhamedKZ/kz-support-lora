@@ -1,7 +1,7 @@
 [project]
 name = "kz-support-lora"
 version = "0.1.0"
-description = "QLoRA fine-tuning of a small open LLM for tool calling in Kazakh/Russian e-commerce and pharmacy support"
+description = "QLoRA fine-tuning of a small open LLM for tool calling for a Kazakh/Russian translation-agency WhatsApp agent"
 readme = "README.md"
 authors = [
     { name = "Nurmukhamed", email = "nurekeashekei@gmail.com" }
@@ -15,5 +15,11 @@ build-backend = "uv_build"
 
 [dependency-groups]
 dev = [
+    "jsonschema>=4.26.0",
     "pytest>=9.2.0",
+    "ruff>=0.17.3",
 ]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = ["--import-mode=importlib"]
