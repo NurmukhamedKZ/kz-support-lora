@@ -97,23 +97,18 @@ def claude_command(system: str) -> list[str]:
     ]
 
 
-def claude_generate(messages: list[dict]) -> dict:
-    schemas = json.dumps([t["function"] for t in TOOLS], ensure_ascii=False)
-    system = (
-        f"{messages[0]['content']}\n\nИнструменты (JSON Schema):\n{schemas}\n\n"
-        'Если нужен инструмент, ответь только JSON {"name": …, "arguments": {…}} без '
-        "пояснений. Если не нужен — ответь клиенту обычным текстом."
-    )
+def claude_call(system: str, prompt: str) -> dict:
+    """Один изолированный вызов `claude -p`: `{"raw", "model_ids"}`."""
     # Пустая папка: модель не должна видеть репозиторий с правильными ответами.
     with tempfile.TemporaryDirectory() as empty:
         done = subprocess.run(
             claude_command(system),
-            input=f"{transcript(messages[1:])}\n\nСделай следующий шаг.",
+            input=prompt,
             capture_output=True,
             text=True,
             cwd=empty,
             check=False,
-            timeout=300,
+            timeout=600,
         )
     if done.returncode:
         raise RuntimeError(f"claude: {done.stderr or done.stdout}")
@@ -121,6 +116,16 @@ def claude_generate(messages: list[dict]) -> dict:
     if answer.get("is_error"):
         raise RuntimeError(f"claude: {answer.get('result')}")
     return {"raw": answer["result"], "model_ids": sorted(answer.get("modelUsage", {}))}
+
+
+def claude_generate(messages: list[dict]) -> dict:
+    schemas = json.dumps([t["function"] for t in TOOLS], ensure_ascii=False)
+    system = (
+        f"{messages[0]['content']}\n\nИнструменты (JSON Schema):\n{schemas}\n\n"
+        'Если нужен инструмент, ответь только JSON {"name": …, "arguments": {…}} без '
+        "пояснений. Если не нужен — ответь клиенту обычным текстом."
+    )
+    return claude_call(system, f"{transcript(messages[1:])}\n\nСделай следующий шаг.")
 
 
 def hf_generator(model_name: str, adapter: str | None):

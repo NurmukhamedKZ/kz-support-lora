@@ -63,7 +63,7 @@ def export(directory: Path = SYNTH_DIR) -> None:
         )
 
 
-def _parse_answer(text: str) -> dict:
+def parse_answer(text: str) -> dict:
     """JSON из ответа модели; обёртка из ``` и пояснения вокруг отбрасываются."""
     return json.loads(text[text.index("{") : text.rindex("}") + 1])
 
@@ -71,7 +71,7 @@ def _parse_answer(text: str) -> dict:
 def collect(directory: Path = SYNTH_DIR) -> tuple[list[dict], list[str]]:
     texts: dict[str, dict[str, str]] = {}
     for path in sorted(directory.glob("answer_*.json")):
-        texts.update(_parse_answer(path.read_text(encoding="utf-8")))
+        texts.update(parse_answer(path.read_text(encoding="utf-8")))
     examples, found = [], []
     lines = (directory / "cards.jsonl").read_text(encoding="utf-8").splitlines()
     for card in map(json.loads, lines):
