@@ -180,7 +180,7 @@ TOOLS = [
                 "file_indexes": {
                     "type": "array",
                     "minItems": 1,
-                    "items": {"type": "integer", "minimum": 0},
+                    "items": {"type": "integer", "minimum": 1},
                     "description": "Номера файлов клиента из контекста",
                 },
                 "client_name": {"type": "string", "minLength": 1},
@@ -215,12 +215,18 @@ TOOLS = [
 TOOL_NAMES = [t["function"]["name"] for t in TOOLS]
 
 _VALIDATORS = {
-    t["function"]["name"]: Draft202012Validator(t["function"]["parameters"])
+    t["function"]["name"]: Draft202012Validator(
+        t["function"]["parameters"],
+        # без него "format": "date" не проверяется, а только аннотирует
+        format_checker=Draft202012Validator.FORMAT_CHECKER,
+    )
     for t in TOOLS
 }
 
 
 def validate_call(name: str, arguments: dict) -> list[str]:
     """Ошибки вызова по схеме инструмента; пустой список — вызов валиден."""
-    validator = _VALIDATORS.get(name, Draft202012Validator({}))
+    validator = _VALIDATORS.get(name)
+    if validator is None:
+        return [f"неизвестный инструмент: {name!r}"]
     return [error.message for error in validator.iter_errors(arguments)]
