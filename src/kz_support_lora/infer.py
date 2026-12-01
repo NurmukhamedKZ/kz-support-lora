@@ -128,6 +128,21 @@ def claude_generate(messages: list[dict]) -> dict:
     return claude_call(system, f"{transcript(messages[1:])}\n\nСделай следующий шаг.")
 
 
+def render_prompt(tokenizer, messages: list[dict], **kwargs):
+    """Токены промпта по шаблону модели. Единственное место: обучение и замер
+    обязаны видеть одинаковый промпт."""
+    return tokenizer.apply_chat_template(
+        _dict_arguments(messages),
+        tools=TOOLS,
+        add_generation_prompt=True,
+        return_dict=True,
+        enable_thinking=False,  # Qwen3-1.7B иначе пишет рассуждения
+        # Llama иначе вклеит инструменты в первое сообщение, даже если оно агента
+        tools_in_user_message=False,
+        **kwargs,
+    )
+
+
 def hf_generator(model_name: str, adapter: str | None):
     """transformers в 4 битах (NF4). Библиотеки GPU ставятся только в Colab."""
     import torch
@@ -150,16 +165,9 @@ def hf_generator(model_name: str, adapter: str | None):
     model.eval()
 
     def generate(messages: list[dict]) -> dict:
-        inputs = tokenizer.apply_chat_template(
-            _dict_arguments(messages),
-            tools=TOOLS,
-            add_generation_prompt=True,
-            return_tensors="pt",
-            return_dict=True,
-            enable_thinking=False,  # Qwen3-1.7B иначе пишет рассуждения
-            # Llama иначе вклеит инструменты в первое сообщение, даже если оно агента
-            tools_in_user_message=False,
-        ).to(model.device)
+        inputs = render_prompt(tokenizer, messages, return_tensors="pt").to(
+            model.device
+        )
         output = model.generate(
             **inputs, max_new_tokens=MAX_NEW_TOKENS, do_sample=False
         )
