@@ -3,6 +3,7 @@
     uv run python -m kz_support_lora.train_data generate [--limit 100]
     uv run python -m kz_support_lora.train_data build
     uv run python -m kz_support_lora.train_data dedup
+    uv run python -m kz_support_lora.train_data filter   # после решения по дублям
 
 `generate` продолжает с того же места после обрыва или лимита подписки.
 """
@@ -27,6 +28,7 @@ SPLITS = {"train": (4000, 1001), "valid": (400, 1002)}  # карточек, seed
 BATCH = 25
 SWAP_SHARE = 0.5
 SIMILARITY = 90
+MAX_COPIES = 5  # одинаковых текстов клиента в обучении
 
 # ә→а, қ→к … (SPEC «Данные»)
 _SWAP = str.maketrans("әқғүұіөңһӘҚҒҮҰІӨҢҺ", "акгууионхАКГУУИОНХ")
@@ -268,15 +270,47 @@ def dedup(directory: Path = TRAIN_DIR, test_path: Path = TEST_PATH) -> None:
         )
 
 
+def filter_train(directory: Path = TRAIN_DIR, test_path: Path = TEST_PATH) -> dict:
+    """Решение по дублям: убрать похожее на тест, оставить до MAX_COPIES копий текста.
+
+    Убранное сохраняется в `removed.tsv`. Тест и валидация не меняются.
+    """
+    plain = _read(directory / "train_noswap.jsonl")
+    leaks = {p[2] for p in similar_pairs(_read(test_path), plain)}
+    copies: dict[str, int] = {}
+    removed, kept = [], set()
+    for row in plain:
+        text = _client_text(row["messages"])
+        copies[text] = copies.get(text, 0) + 1
+        if row["id"] in leaks:
+            removed.append((row["id"], "похоже на тест", text))
+        elif copies[text] > MAX_COPIES:
+            removed.append((row["id"], "лишняя копия", text))
+        else:
+            kept.add(row["id"])
+    for name in ("train", "train_noswap"):
+        rows = [r for r in _read(directory / f"{name}.jsonl") if r["id"] in kept]
+        (directory / f"{name}.jsonl").write_text(
+            "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows),
+            encoding="utf-8",
+        )
+    (directory / "removed.tsv").write_text(
+        "\n".join("\t".join(r) for r in removed), encoding="utf-8"
+    )
+    return {"kept": len(kept), "removed": len(removed), "leaks": len(leaks)}
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("command", choices=["generate", "build", "dedup"])
+    parser.add_argument("command", choices=["generate", "build", "dedup", "filter"])
     parser.add_argument("--limit", type=int, help="только первые N карточек train")
     args = parser.parse_args()
     if args.command == "build":
         print(build())
     elif args.command == "dedup":
         dedup()
+    elif args.command == "filter":
+        print(filter_train())
     else:
         splits = ["train"] if args.limit else list(SPLITS)
         for split in splits:

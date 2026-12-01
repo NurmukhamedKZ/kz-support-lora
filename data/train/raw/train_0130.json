@@ -1,0 +1,86 @@
+{
+ "train-3325": {
+  "m1": "salem, osy audarmanyn bagasy qansha bolady? agylshynsha kerek",
+  "m2": "ia, osy esepteu boyynsha rasimdeniz. atym Aliya"
+ },
+ "train-3326": {
+  "m1": "Ойбой, тіл туралы ойым өзгерді. Енді орысшаға керек болып тұр"
+ },
+ "train-3327": {
+  "m1": "Сәлеметсіз бе",
+  "reply": "Сәлеметсіз бе! Не аудару керек?"
+ },
+ "train-3328": {
+  "m1": "Сәлем, прайсты жібере аласыздар ма? бағалар тізімі керек еді"
+ },
+ "train-3329": {
+  "m1": "Салем, қайырлы күн",
+  "reply": "Сәлеметсіз бе! Что нужно перевести?"
+ },
+ "train-3330": {
+  "m1": "Здравствуйте, мой перевод уже готов? или на каком он сейчас этапе"
+ },
+ "train-3331": {
+  "m1": "Сәлем, файлсыз сұрап жатырмын. Свидетельство о разводе керек, 3 дана, казахшадан ағылшынға. Сколько будет стоить?"
+ },
+ "train-3332": {
+  "m1": "Поправьте в заказе объём, там страниц 28"
+ },
+ "train-3333": {
+  "m1": "а сколько это будет стоить? перевод нужен на английский",
+  "m2": "Да, оформляйте по этому расчёту. Меня зовут Мадина"
+ },
+ "train-3334": {
+  "m1": "Tapsyrysta kolemin tuzete salynyzshy, 30 bet bolady"
+ },
+ "train-3335": {
+  "m1": "Salemetsiz be, prays zhibere alasyzdar ma? bagalary kerek edi"
+ },
+ "train-3336": {
+  "m1": "salem, bagasy qansha? turikshege audaru kerek",
+  "m2": "al ozgerismen qansha bolady? barlyq qujatqa apostil kerek"
+ },
+ "train-3337": {
+  "m1": "Сәлем, сколько стоит? на русский надо перевести",
+  "m2": "Да, давайте оформим по этому расчёту. Страниц 4 всего"
+ },
+ "train-3338": {
+  "m1": "Сәлем, заказымды өзгертейік деп едім. Переводчикке пожелание: аттарды паспорттағыдай жазсын"
+ },
+ "train-3339": {
+  "m1": "Сәлем, жібергендерді аудару қанша болады? Русский язык керек"
+ },
+ "train-3340": {
+  "m1": "Здравствуйте, мой перевод готов уже? Или на каком этапе он сейчас"
+ },
+ "train-3341": {
+  "m1": "salemetsiz be, bizdin kompaniaga ayyna audarmalarga shart zhasau mumkin be? qalay uiymdastyramyz"
+ },
+ "train-3342": {
+  "m1": "salem, qansha tuedi? agylshynga audaru kerek",
+  "m2": "Иә, осы расчет бойынша оформляйте. 24 январьға дейін керек"
+ },
+ "train-3343": {
+  "m1": "Сәлем, бағасын әлі айтқан жоқсыздар, но сразу заказ оформите пожалуйста. На русский язык керек"
+ },
+ "train-3344": {
+  "m1": "Добрый день, сколько будет стоить перевод? Нужен на английский"
+ },
+ "train-3345": {
+  "m1": "Сәлем, прайс жібересіздер ме? Цены керек еді"
+ },
+ "train-3346": {
+  "m1": "salem, osynyn audarmasy qansha turady? qazaq tiline kerek"
+ },
+ "train-3347": {
+  "m1": "salemetsiz be, qujatty audartqym keledi",
+  "m2": "zharaydy, tapsyrysty rasimdey salynyzshy, fail zhibermeymin",
+  "reply": "Файлсыз тапсырысты рәсімдей алмаймыз, құжатты жіберіңізші."
+ },
+ "train-3348": {
+  "m1": "Здравствуйте, сколько стоит перевод свидетельства о браке, 1 штука? С китайского на русский, файла пока нет"
+ },
+ "train-3349": {
+  "m1": "salem, bagasy qansha bolady? qytaishaga audaru kerek. skan zhaman nemese qolzhazba bolwy mumkin, aldyn ala aitip qoyayyn"
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "train-1650": {
+  "m1": "можно живого менеджера позвать? хочу с человеком поговорить"
+ },
+ "train-1651": {
+  "m1": "Бұны аудару қанша тұрады?",
+  "reply": "Қай тілге аудару керек?"
+ },
+ "train-1652": {
+  "m1": "menedzherdi shakyrshy pozhaluysta, tirі adammen soilesemin"
+ },
+ "train-1653": {
+  "m1": "Сәлем",
+  "reply": "Сәлеметсіз бе! Не аудару керек?"
+ },
+ "train-1654": {
+  "m1": "русский тілге аударсақ қанша болады?",
+  "m2": "а если с изменением сколько будет? бүгін керек еді"
+ },
+ "train-1655": {
+  "m1": "menin audarmam dayyn ba, qazir qaida eken"
+ },
+ "train-1656": {
+  "m1": "hujatty audartkym keledi, tapsyris bermekshimin",
+  "m2": "endi tapsyrysty rәsimdep berinizshi, fayl zhibermeymin",
+  "reply": "Fayl zhibermeseniz tapsyrysty rәsimdeu mumkin emes, zhiberinizshi."
+ },
+ "train-1657": {
+  "m1": "cenu poka ne govorili, srazu oformlyayte zakaz pozhaluysta, perevod na kitayskiy"
+ },
+ "train-1658": {
+  "m1": "Здравствуйте, нужно перевести договор аренды, на турецкий",
+  "m2": "а сколько это будет стоить?"
+ },
+ "train-1659": {
+  "m1": "сколько стоит перевести то что я прислал? на турецкий нужно"
+ },
+ "train-1660": {
+  "m1": "Тірі менеджерді шақыршы, адаммен сөйлескім келеді"
+ },
+ "train-1661": {
+  "m1": "Бағасын айтпадыңдар ғой, бірден тапсырыс рәсімдей беріңіз. Ағылшын тіліне керек"
+ },
+ "train-1662": {
+  "m1": "переводчику пожелание: имена пишите как в паспорте пожалуйста"
+ },
+ "train-1663": {
+  "m1": "Здравствуйте, сколько будет стоить перевод на русский? И на все документы нужен апостиль"
+ },
+ "train-1664": {
+  "m1": "Позовите живого менеджера пожалуйста"
+ },
+ "train-1665": {
+  "reply": "Құжаттың файлын немесе фотосын жіберіңізші."
+ },
+ "train-1666": {
+  "m1": "salemetsiz be",
+  "reply": "Salemetsiz be! Ne audaru kerek?"
+ },
+ "train-1667": {
+  "m1": "audarmashyga tilek: kestelerdi originaldagydai saktap koisanyzdar"
+ },
+ "train-1668": {
+  "m1": "agylshyn tiline audarsa kansha bolady?",
+  "m2": "osy esepteu boyynsha tapsyrysty rasimdenizshi, 26 aqpanga deyin kerek"
+ }
+}

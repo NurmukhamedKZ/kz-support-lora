@@ -25,3 +25,8 @@ data/preview*.md
 data/live/*.csv
 data/live/test.jsonl
 data/synth/prompt_*.txt
+
+# Rebuilt from cards and raw texts: train_data build && train_data filter
+data/train/train.jsonl
+data/train/train_noswap.jsonl
+data/train/valid.jsonl

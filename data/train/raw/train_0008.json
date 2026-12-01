@@ -1,0 +1,94 @@
+{
+ "train-0151": {
+  "m1": "Салеметсіз бе, құжат перевод жасатайын деп едім",
+  "m2": "заказ оформить етіп жіберіңізші",
+  "reply": "Әрине, тек файлды немесе фотосын жіберіңізші, файлсыз заказ оформить ете алмаймыз."
+ },
+ "train-0152": {
+  "m1": "сәлем! дипломды ағылшын тіліне перевод жасау керек еді",
+  "m2": "а сколько стоит болады?"
+ },
+ "train-0153": {
+  "m1": "audarmashyga aityp qoiynyzshy, esim-familiialar pasporttagydai jazylsyn"
+ },
+ "train-0154": {
+  "m1": "Мына шартты орыс тіліне аудару қанша тұрады?",
+  "m2": "Ал шұғыл керек болса ше, бір тәуліктің ішінде? Онда бағасы қанша болады?"
+ },
+ "train-0155": {
+  "m1": "а сколько будет стоить перевести это на китайский?",
+  "m2": "да, оформляйте по этой сумме. меня Алия зовут"
+ },
+ "train-0156": {
+  "m1": "Осы жіберген құжаттарымды ағылшын тіліне аудару қанша болады?"
+ },
+ "train-0157": {
+  "m1": "agylshynshaga audarsa qansha bolady?",
+  "m2": "ia rasimdei berinizder. maga 19 aqpanga deiin kerek"
+ },
+ "train-0158": {
+  "m1": "zdravstvuite, mozhno izmenit moi zakaz? srok teper 28 fevralya"
+ },
+ "train-0159": {
+  "m1": "salemetsiz be",
+  "reply": "Salemetsiz be! Qandai qujatty audaru kerek?"
+ },
+ "train-0160": {
+  "m1": "Здравствуйте, мне бы перевод документа заказать",
+  "m2": "оформите заказ пожалуйста",
+  "reply": "Чтобы оформить заказ, нам нужен сам документ. Пришлите, пожалуйста, файл или фото."
+ },
+ "train-0161": {
+  "m1": "сколько стоит перевод на английский",
+  "m2": "Хорошо, меня устраивает, оформляйте. Мадина"
+ },
+ "train-0162": {
+  "m1": "рахмет сизге, сау болыныз",
+  "reply": "Сизге де рахмет, сау болыныз!"
+ },
+ "train-0163": {
+  "m1": "maqalany qazaq tiline audaruga birden zakaz rasimdep jiberinizshi"
+ },
+ "train-0164": {
+  "m1": "qytai tiline audarsanyzdar qanshaga tusedi",
+  "m2": "jaraidy, kelisemin. osy bagamen zakaz jasai berinizder"
+ },
+ "train-0165": {
+  "m1": "паспортты китайский тіліне аударса қанша тұрады?",
+  "m2": "айтпақшы сіздер сағат нешеге дейін жұмыс істейсіздер?",
+  "reply": "Біз дүйсенбі–жұма күндері 9:00-ден 18:00-ге дейін жұмыс істейміз."
+ },
+ "train-0166": {
+  "m1": "коп рахмет, сау болып турыныздар",
+  "reply": "Сау болыныз!"
+ },
+ "train-0167": {
+  "m1": "рахмет большое, сау болыңыз!",
+  "reply": "Сізге де рахмет, сау болыңыз!"
+ },
+ "train-0168": {
+  "m1": "zakazda bet sanyn tuzetinizshi, durysy 26 bet"
+ },
+ "train-0169": {
+  "m1": "salem, menin audarmam daiyn boldy ma? alde qai kezende jatyr"
+ },
+ "train-0170": {
+  "m1": "osyny qazaqshaga audaru qansha turady eken"
+ },
+ "train-0171": {
+  "m1": "zakazdyn merzimin auystyryp berinizshi, endi 5 qantar bolsyn"
+ },
+ "train-0172": {
+  "m1": "доверенностьты түрік тіліне аудару сколько будет?",
+  "m2": "иә, давайте осы расчет бойынша оформляйте"
+ },
+ "train-0173": {
+  "m1": "заказдың срогын ауыстыруға бола ма? вторникке қойыңызшы"
+ },
+ "train-0174": {
+  "m1": "pasportty arab tiline audaru qansha bolady?"
+ },
+ "train-0175": {
+  "m1": "сәлеметсіз бе, прайс жібере аласыз ба? бағаларын көрейін деп едім"
+ }
+}

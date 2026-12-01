@@ -1,0 +1,86 @@
+{
+ "train-2625": {
+  "m1": "salem, gotovyi perevod ustava prishel, a tam oshibki est. nado ispravit"
+ },
+ "train-2626": {
+  "m1": "zdravstvuyte, prishlite pozhalusta prays so cenami"
+ },
+ "train-2627": {
+  "m1": "Нужно перевести удостоверение личности, перевод на русский",
+  "m2": "А сколько это будет стоить?"
+ },
+ "train-2628": {
+  "m1": "skolko budet stoit perevod etogo faila na kazakhskii?"
+ },
+ "train-2629": {
+  "m1": "Бұл қанша тұрады? ағылшынға аудару керек",
+  "m2": "Подумаю да, кейін жазамын"
+ },
+ "train-2629_reply": null,
+ "train-2630": {
+  "m1": "zdravstvuyte, moy perevod gotov uje? ili gde on seychas"
+ },
+ "train-2631": {
+  "m1": "Сколько будет стоить? Перевод нужен на английский",
+  "m2": "А где у вас офис находится?"
+ },
+ "train-2632": {
+  "m1": "assalaumagaleykum, v gotovom perevode vypiski oshibki nashol, posmotrite pls"
+ },
+ "train-2633": {
+  "m1": "Сәлеметсіз бе"
+ },
+ "train-2634": {
+  "m1": "Сәлем, баға тізімін (прайс) жіберіп жіберсеңіз екен"
+ },
+ "train-2635": {
+  "m1": "Сәлем, құрылғының нұсқаулығын қазақ тіліне аудару қанша тұрады? файл әлі жібермедім"
+ },
+ "train-2636": {
+  "m1": "fayldy zhibergem, orysshaga audaru kancha turady?"
+ },
+ "train-2637": {
+  "m1": "kancha turady? agylshynshaga audaru kerek",
+  "m2": "oilanyp korem, keyin zhazam"
+ },
+ "train-2638": {
+  "m1": "Сколько это будет стоить? Перевод на русский",
+  "m2": "Хорошо, оформляйте заказ по этому расчёту"
+ },
+ "train-2639": {
+  "m1": "Көлемін түзетіңіз, беттер саны 19"
+ },
+ "train-2640": {
+  "m1": "Бұл қанша тұрады? Ағылшын тіліне аудару керек",
+  "m2": "Иә, осы есептеу бойынша тапсырысты рәсімдеңіз"
+ },
+ "train-2641": {
+  "m1": "Спасибо, до свидания!"
+ },
+ "train-2642": {
+  "m1": "skolko stoit? nuzhen perevod na turetskiy",
+  "m2": "da, oformlyayte zakaz po etomu raschetu. menya Madina zovut"
+ },
+ "train-2643": {
+  "m1": "салем, прайс жібере аласыз ба? список цен керек"
+ },
+ "train-2644": {
+  "m1": "Здравствуйте, пришлите, пожалуйста, прайс"
+ },
+ "train-2645": {
+  "m1": "Сәлем, банковская выписканы английскийге аударуға қанша тұрады? файл жоқ әлі"
+ },
+ "train-2646": {
+  "m1": "skolko stoit? nado na turetskiy",
+  "m2": "oformlyayte po etomu raschetu, stranic 1"
+ },
+ "train-2647": {
+  "m1": "Я передумал, перевод лучше сделать на английский"
+ },
+ "train-2648": {
+  "m1": "salemetsiz be, prays zhiberip zhibereseniz, bagasyn korsem"
+ },
+ "train-2649": {
+  "m1": "salem, diplom audaru kancha turady? 1 dana, turik tilinen oryscha. fayl zhok"
+ }
+}

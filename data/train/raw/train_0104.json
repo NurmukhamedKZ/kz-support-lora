@@ -1,0 +1,89 @@
+{
+ "train-2650": {
+  "m1": "сколько будет стоить перевод на казахский?",
+  "m2": "Да, оформляйте по этому расчёту. Там 1 страница"
+ },
+ "train-2651": {
+  "m1": "Skolko stoit perevod na angliyskiy?",
+  "m2": "A skidku mozhno sdelat?"
+ },
+ "train-2652": {
+  "m1": "Аудармашыга айтыныз, мор мен штамптарды да аударсын"
+ },
+ "train-2653": {
+  "m1": "Менин аудармам дайын ба, казир кайда?"
+ },
+ "train-2654": {
+  "m1": "Zdravstvuyte, hochu zakazat perevod dokumenta",
+  "m2": "Oformite zakaz pozhaluysta, fail otpravlyat ne budu",
+  "reply": "Prishlite, pozhaluysta, fail, bez nego zakaz ne oformit."
+ },
+ "train-2655": {
+  "m1": "Skolko stoit perevod etogo na kitayskiy? Srazu preduprezhdayu, skan plohoy ili tekst ot ruki"
+ },
+ "train-2656": {
+  "m1": "Zdravstvuyte, hochu izmenit zakaz. Peredumal, nuzhen perevod na russkiy"
+ },
+ "train-2657": {
+  "m1": "Устав компаниясын ағылшынға аудару керек",
+  "m2": "Қанша тұрады?"
+ },
+ "train-2658": {
+  "m1": "privet, nuzhen perevod odnogo dokumenta",
+  "m2": "mozhno prosto oformit zakaz? fayl ne budu slat",
+  "reply": "Pozhaluysta, prishlite fayl, bez nego my ne smozhem oformit zakaz."
+ },
+ "train-2659": {
+  "m1": "Жібергen файлды орыс тіліне аудару қанша тұрады? Бүгін керек еді"
+ },
+ "train-2660": {
+  "m1": "Салеметсиз бе",
+  "reply": "Салеметсиз бе! Нени аудару керек?"
+ },
+ "train-2661": {
+  "m1": "Конференцияда синхронды аударма жасайсыздар ма?"
+ },
+ "train-2662": {
+  "m1": "Скиньте прайс пожалуйста"
+ },
+ "train-2663": {
+  "m1": "perevod na russkiy skolko budet?",
+  "m2": "da oformlyayte po etomu raschetu. menya zovut Erlan"
+ },
+ "train-2664": {
+  "m1": "Менің аудармам дайын ба? Қазір қайда?"
+ },
+ "train-2665": {
+  "m1": "spasibo bolshoe, vsego horoshego, do svidaniya",
+  "reply": "Vsego dobrogo!"
+ },
+ "train-2666": {
+  "m1": "Тірі менеджерді шақырыңызшы, живой человек нужен"
+ },
+ "train-2667": {
+  "m1": "Сәлем, медицинская выписканы ағылшынға аудару қанша тұрады? Файлды жібермедім әлі",
+  "reply": "Құжаттың файлын немесе фотосын жіберіңізші, пожалуйста."
+ },
+ "train-2668": {
+  "m1": "Переводчикке өтініш: мөрлер мен штамптарды да аударыңыз"
+ },
+ "train-2669": {
+  "m1": "Переводчикке тілек: таблицаларды оригиналдағыдай сақтаңыз"
+ },
+ "train-2670": {
+  "m1": "prays skinte pozhaluysta"
+ },
+ "train-2671": {
+  "m1": "Тапсырысты озгертип берсениз, ойымды озгерттим, англисше аударыныз"
+ },
+ "train-2672": {
+  "m1": "Багасын али айткан жок, бирден заказды оформить етиңіз, орысшаға аудару керек"
+ },
+ "train-2673": {
+  "m1": "Файлсыз сурайын, олим туралы куалик 1 дана, казак тилинен орыс тилине аударуга канша турады?"
+ },
+ "train-2674": {
+  "m1": "Англис тилине аударса канша турады?",
+  "m2": "Озгеристен кейин канша болады? Шугыл керек, бир таулик ишинде"
+ }
+}

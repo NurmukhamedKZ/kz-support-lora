@@ -1,0 +1,92 @@
+{
+ "train-3150": {
+  "m1": "skolko stoit perevod na angliyskiy?",
+  "m2": "a do skolki vy rabotaete?",
+  "reply": "Mi rabotaem s ponedelnika po pyatnitsu s 9:00 do 18:00, ofis v Almaty, ul. Primernaya, 1."
+ },
+ "train-3151": {
+  "m1": "Сәлем, прайс жібересіз бе? бағалар тізімі керек еді"
+ },
+ "train-3152": {
+  "m1": "Ағылшын тіліне аудару қанша тұрады?",
+  "m2": "Осы есеп бойынша тапсырысты растаймын"
+ },
+ "train-3153": {
+  "m1": "Саламатсызба, документ аудартып алайын деп едим",
+  "m2": "Заказды расимдеп берсениз, файлды жибермеймин",
+  "reply": "Файлсыз заказды расимдеу болмайды, файлды жиберинизши."
+ },
+ "train-3154": {
+  "m1": "Здравствуйте, мой перевод уже готов? или где он сейчас"
+ },
+ "train-3155": {
+  "m1": "Жіберген құжаттарды орыс тіліне аудару қанша тұрады?"
+ },
+ "train-3156": {
+  "m1": "Сколько будет стоить? Ағылшынша керек",
+  "m2": "Ок, осы расчёт бойынша заказ оформляйте, растаймын"
+ },
+ "train-3157": {
+  "m1": "Ағылшын тіліне перевод қанша тұрады?"
+ },
+ "train-3158": {
+  "m1": "Мынау статьяны қазақшаға аудару сколько стоит?"
+ },
+ "train-3159": {
+  "m1": "angliyshaga audaru kansha turady?",
+  "m2": "osy esep boyynsha zakazdy rastaymyn"
+ },
+ "train-3160": {
+  "m1": "prays zhibere salasyzba, bagalar tizimi kerek edi"
+ },
+ "train-3161": {
+  "m1": "ustavty qazaq tiline audaru kerek",
+  "m2": "qansha turady? skan nashar nemese qolzhazba bolui mumkin aldyn ala aitayyn"
+ },
+ "train-3162": {
+  "m1": "skolko stoit perevod na turetskiy?",
+  "m2": "podtverzhdayu zakaz po etomu raschetu"
+ },
+ "train-3163": {
+  "m1": "Прайс жібере аласыз ба? бағалар тізімі керек"
+ },
+ "train-3164": {
+  "m1": "seychas zhe oformite zakaz pozhaluysta, cenu mne esche ne nazvali. perevod na russkiy"
+ },
+ "train-3165": {
+  "m1": "Салем",
+  "reply": "Саламатсызба! Не аудару керек?"
+ },
+ "train-3166": {
+  "m1": "Сколько будет стоить перевод научной статьи на испанский?"
+ },
+ "train-3167": {
+  "m1": "Жиберген документтерди англисше аудару канша турады? Бугин керек",
+  "reply": null
+ },
+ "train-3168": {
+  "m1": "Здравствуйте, сколько стоит перевод договора аренды на английский? Файл пока не присылал",
+  "reply": "Пришлите, пожалуйста, файл или фото документа."
+ },
+ "train-3169": {
+  "m1": "Тири адаммен сойлеским келеди, менеджерди шакырыныз"
+ },
+ "train-3170": {
+  "m1": "prays-list prishlite pozhaluysta"
+ },
+ "train-3171": {
+  "m1": "Заказда бет саны 16 болсын, исправьте пожалуйста"
+ },
+ "train-3172": {
+  "m1": "orys tiline audaru kansha turady?",
+  "m2": "oylanyp koreyin, keyinirek zhauap beremin",
+  "reply": "Zhaksy, oylanynyz. Suraq bolsa zhazynyz."
+ },
+ "train-3173": {
+  "m1": "Орысшаға аудару сколько стоит?",
+  "m2": "Осы расчёт бойынша заказды растаймын. Меня Айгерим зовут"
+ },
+ "train-3174": {
+  "m1": "Договор аренды на корейский сколько будет стоить?"
+ }
+}

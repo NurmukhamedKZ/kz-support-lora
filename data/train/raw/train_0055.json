@@ -1,0 +1,93 @@
+{
+ "train-1375": {
+  "m1": "Сәлеметсіз бе, тапсырысты өзгертсем бола ма? Аударма тілін ауыстырғым келеді, ағылшынша емес, орысша керек"
+ },
+ "train-1376": {
+  "m1": "Срок поменяйте пожалуйста, нужно ко вторнику. И для переводчика запишите что оригинал я привезу в офис"
+ },
+ "train-1377": {
+  "m1": "Salem, skolko stoit perevod? Dokument attestat, 2 shtuki, s kazakhskogo na angliyskiy. Fayla net, skan budet plohoy ili tam ot ruki napisano"
+ },
+ "train-1378": {
+  "m1": "Audarma kancha turady? Orys tiline kerek edi"
+ },
+ "train-1379": {
+  "m1": "Сколько будет стоить, если перевести на турецкий?",
+  "m2": "Ок, оформляйте заказ по этой цене"
+ },
+ "train-1380": {
+  "m1": "Ағылшынша аударма қанша тұрады? Срочно керек, бір тәулікке дейін болса екен"
+ },
+ "train-1381": {
+  "m1": "Zdravstvuyte, hochu zakazat perevod dokumenta",
+  "m2": "Oformite zakaz pozhaluysta, fayl poka ne prisylayu",
+  "reply": "Zakazdy rasimdeu ushin fayl kerek, fayldy zhibersenizshi. Sizsiz zakaz oformit etu mumkin emes."
+ },
+ "train-1382": {
+  "m1": "Rahmet, sau bolynyz!",
+  "reply": "Rahmet, sau bolynyz!"
+ },
+ "train-1383": {
+  "m1": "Бұл свидетельство о разводе, русскаға аудару керек",
+  "m2": "Сколько стоит болады?"
+ },
+ "train-1384": {
+  "m1": "Kitay tiline audarsa kancha bolady?"
+ },
+ "train-1385": {
+  "m1": "И ещё пожелание переводчику: имена пишите как в паспорте"
+ },
+ "train-1386": {
+  "m1": "Қытай тіліне қанша тұрады? Китайский керек",
+  "m2": "Ок, оформляй по этому расчету. Страниц 3 там"
+ },
+ "train-1387": {
+  "m1": "Сәлем, құжатымды аудартқым келеді",
+  "m2": "Тапсырысты рәсімдеп жіберіңізші, файл әзірге жоқ"
+ },
+ "train-1387-reply": {},
+ "train-1388": {
+  "m1": "Аударма тілін ойлансам, енді ағылшын тілі керек екен"
+ },
+ "train-1389": {
+  "m1": "Орысшаға аударса қанша болады?",
+  "m2": "Жарайды, осы бағамен рәсімдей беріңіз"
+ },
+ "train-1390": {
+  "m1": "Kazakshaga audarsa kancha turady?",
+  "m2": "Zharaydy, osy esepten boyynsha zakazdy oformit etinizshi"
+ },
+ "train-1391": {
+  "m1": "Орысшаға аудару қанша тұрады?",
+  "m2": "Жарайды, осы есеппен рәсімдеңіз. Сәрсенбіге дейін дайын болса екен"
+ },
+ "train-1392": {
+  "m1": "Китайский тілге перевод сколько стоит?",
+  "m2": "Ок, оформляй по этому расчету. Нужно к 7 декабря"
+ },
+ "train-1393": {
+  "m1": "Salem, perevod skolko stoit? Instruktsiya k oborudovaniyu, na angliyskiy. Fayl ne otpravlyal poka",
+  "reply": "Здравствуйте! Пришлите, пожалуйста, файл или фото документа."
+ },
+ "train-1394": {
+  "m1": "Ағылшынға аударса қанша болады?",
+  "m2": "Жарайды, осы бағамен рәсімдеңіз. Беті екеу"
+ },
+ "train-1395": {
+  "m1": "а сколько стоит перевести?",
+  "reply": "На какой язык нужно перевести?"
+ },
+ "train-1396": {
+  "m1": "Obemdi duryestap kyoynyz, 25 bet bolady"
+ },
+ "train-1397": {
+  "m1": "Kazakh tiline audarsa kancha bolady? Barlyk dokumentke apostil kerek"
+ },
+ "train-1398": {
+  "m1": "Срокты озгертип койынызши, готово болсын сегодняшнее куннен 2 кундей кейин"
+ },
+ "train-1399": {
+  "m1": "Audarma kancha turady?",
+  "reply": "Kay tilge audaru kerek?"
+ }
+}

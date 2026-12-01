@@ -1,0 +1,90 @@
+{
+ "train-2725": {
+  "m1": "Сәлем, мынаны ағылшын тіліне аудару қанша тұрады?",
+  "m2": "Иә, осы бағамен рәсімдеңіздер"
+ },
+ "train-2726": {
+  "m1": "Salem, munyn agylshyn tiline audaru kansha turady?",
+  "m2": "Ozgerisimen kansha bolady? Skan zhaman nemese mətin koldan zhazylgan, soni aitip koyaiyn"
+ },
+ "train-2727": {
+  "m1": "Сәлем, осыны турецкийге аудару керек, бірден заказ рәсімдеп жібер плз, бағасын әлі айтқан жоқсыздар"
+ },
+ "train-2728": {
+  "m1": "Аудармашыға тілек бар: кестелерді оригиналдағыдай сақтасын"
+ },
+ "train-2729": {
+  "m1": "salem, orys tiline audarsa kansha bolady?",
+  "m2": "ok, osy bagamen ruresimdei beriniz"
+ },
+ "train-2730": {
+  "m1": "Сәлеметсіз бе, орыс тіліне аудару қанша болады?",
+  "m2": "Өзгеріспен қанша болады? Барлық құжатқа апостиль керек"
+ },
+ "train-2731": {
+  "m1": "Привет, сколько будет перевод на турецкий?",
+  "m2": "Я подумаю и отвечу позже",
+  "reply": "Хорошо, будем ждать вашего ответа. Если появятся вопросы, пишите."
+ },
+ "train-2732": {
+  "m1": "salem, osyny turik tiline audaru kerek, birden zakaz ruresimdep zhiberinizshi, bagasyn aityp ulgermedinizder"
+ },
+ "train-2733": {
+  "m1": "Salemetsiz be, fayl zhok, bagasyn aitynyzshy. Ajyrasu turaly kuәlik, 1 dana, oris tilinen kytai tiline. Barlyk kuzhattyn notarialdy rastaluy kerek"
+ },
+ "train-2734": {
+  "m1": "salem, osy faildy orys tiline audarsa kansha bolady? barlyk kuzhatqa notarius rastauy kerek"
+ },
+ "train-2735": {
+  "m1": "Здравствуйте, а на русский сколько будет стоить?",
+  "m2": "Да, оформляйте по этому расчёту. Объём сразу уточню: страниц 8"
+ },
+ "train-2736": {
+  "m1": "Рахмет, сау болыңыз!",
+  "reply": "Рахмет, сау болыңыз!"
+ },
+ "train-2737": {
+  "m1": "Salem, osyny oris tiline audarganda qansha bolady?"
+ },
+ "train-2738": {
+  "m1": "Здравствуйте, в готовом переводе нашёл ошибки, посмотрите пожалуйста"
+ },
+ "train-2739": {
+  "m1": "Сәлем, тапсырыстың мерзімін өзгертейік, енді 14 наурызға болсын. Аудармашыға жазып қойыңызшы, төлнұсқаны офиске өзім әкелемін"
+ },
+ "train-2740": {
+  "m1": "salem, medicinalyk vypiska audarmasy kansha turady? nemis tiline kerek"
+ },
+ "train-2741": {
+  "m1": "Сәлем, это сколько стоит перевести будет?",
+  "reply": "Сәлеметсіз бе! Құжатты қай тілге аударамыз?"
+ },
+ "train-2742": {
+  "m1": "Сәлем, в готовом переводе ошибки нашла, посмотрите плиз",
+  "reply": ""
+ },
+ "train-2743": {
+  "m1": "Salemetsiz be, bizdin kompaniya ushin ayyna audarma zhasaityn kelisimshart zhasasa bola ma?"
+ },
+ "train-2744": {
+  "m1": "Сәлем, қазақшаға аударса сколько будет?",
+  "m2": "Ал офис қайда орналасқан?",
+  "reply": "Офис Алматыда, ул. Примерная, 1. Жұмыс уақыты дс–жм 9:00–18:00."
+ },
+ "train-2745": {
+  "m1": "Здравствуйте, подскажите цену перевода свидетельства о рождении, 1 штука, с казахского на английский. Файла нет"
+ },
+ "train-2746": {
+  "m1": "Salem, menin audarmam dayyn ba, qazir qayda?"
+ },
+ "train-2747": {
+  "m1": "Добрый день, сколько стоит перевод этого на английский? И нужно нотариальное заверение"
+ },
+ "train-2748": {
+  "m1": "Сәлем, ағылшынға аударса қанша болады?",
+  "m2": "Иә, осы есеппен рәсімдей беріңіз. Менің атым Алия"
+ },
+ "train-2749": {
+  "m1": "Тапсырыс көлемін түзетіңіз, 15 бет болады"
+ }
+}

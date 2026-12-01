@@ -1,0 +1,93 @@
+{
+ "train-3725": {
+  "m1": "skolko stoit perevesti?",
+  "reply": "На какой язык нужно перевести?"
+ },
+ "train-3726": {
+  "m1": "Сәлем, құжат аударту керек еді",
+  "m2": "Тапсырысты рәсімдеп беріңізші, файлды қазір жібермеймін",
+  "reply": "Файлсыз тапсырысты рәсімдей алмаймыз, құжаттың файлын немесе фотосын жіберіңізші."
+ },
+ "train-3727": {
+  "m1": "Ойбай, аудару тілін ауыстырайын деп едім, ағылшын тіліне керек болды"
+ },
+ "train-3728": {
+  "m1": "Сәлеметсіздер ме",
+  "reply": "Сәлеметсіз бе! Что вам нужно перевести?"
+ },
+ "train-3729": {
+  "m1": "zdravstvuyte, u vas est sinhronnyj perevod na konferentsii?"
+ },
+ "train-3730": {
+  "m1": "bagasy kansha tur agylshyn tiline audaru?",
+  "m2": "ozgertkennen keyin kansha bolady? barlyk kuzhattardy notarialdy rastau kerek"
+ },
+ "train-3731": {
+  "m1": "Здравствуйте, поменяйте срок заказа, нужно к субботе"
+ },
+ "train-3732": {
+  "m1": "russki tilge audarsa kansha turady?",
+  "m2": "ia, osy esepteu boiynsha tapsyrysty rasimdenizshi"
+ },
+ "train-3733": {
+  "m1": "ағылшын тіліне аударса қанша болады?",
+  "m2": "Иә, осы есеп бойынша тапсырысты рәсімдеңіз. Менің атым Мадина"
+ },
+ "train-3734": {
+  "m1": "agylshyn tiline audarsa kansha turady",
+  "m2": "ofis kaida ornalaskan?",
+  "reply": "Біздің офис Алматыда, Примерная к-сі, 1 мекенжайында. Жұмыс уақыты дүйсенбі–жұма 9:00–18:00."
+ },
+ "train-3735": {
+  "m1": "salam, fayl yok, no cena uznat hochu. svidetelstvo o brake 1 shtuka, s turetskogo na russkij. skolko budet?"
+ },
+ "train-3736": {
+  "m1": "Сколько будет стоить перевод этого файла на английский?"
+ },
+ "train-3737": {
+  "m1": "Здравствуйте, скиньте пожалуйста прайс"
+ },
+ "train-3738": {
+  "m1": "Сколько будет стоить перевод, қанша болады?",
+  "reply": "На какой тілге аудару керек?"
+ },
+ "train-3739": {
+  "m1": "angliyskiy tilinde kansha turady?",
+  "m2": "da, osy raschet boyynsha zakazdy oformit etinizshi. 24 bet bar"
+ },
+ "train-3740": {
+  "m1": "menin audarmam dayyn ba? ne ol kazir kayda"
+ },
+ "train-3741": {
+  "m1": "salem, audarma kansha turady? fayl zhibermedim, kelisimshart arenda boiynsha, kazak tiline kerek",
+  "reply": "Құжаттың файлын немесе фотосын жіберіңізші."
+ },
+ "train-3742": {
+  "m1": "zakazda oshibka, stranic 30 dolzhno byt"
+ },
+ "train-3743": {
+  "m1": "kazak tiline audarsa kansha bolady",
+  "m2": "ia, osy esep boiynsha tapsyrysty rasimdenizder. menin atym Aliya"
+ },
+ "train-3744": {
+  "m1": "түрік тіліне аударса қанша тұрады?",
+  "m2": "Иә, осы есеп бойынша тапсырыс рәсімдеңіз. 12 қаңтарға дейін керек. Аты-жөнім Мадина"
+ },
+ "train-3745": {
+  "m1": "menin audarmam dayin ba, kazir kaida"
+ },
+ "train-3746": {
+  "m1": "srokty ozgertshi, zhana srok 6 dekabr. audarmashyga zhazyp kojynyzshy: original ofiske ozim alyp kelemin"
+ },
+ "train-3747": {
+  "m1": "Ағылшын тіліне аударуға қанша тұрады? Бүгін керек еді"
+ },
+ "train-3748": {
+  "m1": "ағылшын тіліне аудару қанша тұрады? бүгіннің өзінде керек",
+  "reply": "Файлды алдым, қазір қарап көрейін."
+ },
+ "train-3749": {
+  "m1": "oris tiline audarsa kansha turady",
+  "m2": "ia, osy esep boiynsha tapsyrysty rasimdenizder. menin atym Aliya"
+ }
+}

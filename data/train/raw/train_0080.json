@@ -1,0 +1,86 @@
+{
+ "train-2050": {
+  "m1": "skolko budet stoit perevod na turetskiy? nuzhno segodnya zhe"
+ },
+ "train-2051": {
+  "m1": "Жібергенімнің аудармасы қанша тұрады? Орысшаға керек. Барлық құжатты нотариус арқылы заверить еткізу керек"
+ },
+ "train-2052": {
+  "m1": "prishlite pozhaluysta prays so vsemi cenami"
+ },
+ "train-2053": {
+  "m1": "Қате жазып жіберіппін, там 15 бет болады, исправьте please"
+ },
+ "train-2054": {
+  "m1": "Здравствуйте, хочу заказать перевод документа",
+  "m2": "Оформите мне заказ пожалуйста, файл пока не буду отправлять",
+  "reply": "Для оформления заказа мне нужен файл, без него заказ оформить не получится. Пришлите, пожалуйста."
+ },
+ "train-2055": {
+  "m1": "Сәлем, файлсыз сұрайын, аттестат аудару қанша тұрады? 2 дана, қазақшадан русскийге"
+ },
+ "train-2056": {
+  "m1": "srok pomenyayte pozhaluysta, nuzhno chtob gotovo bylo cherez 5 dney ot segodnya"
+ },
+ "train-2057": {
+  "m1": "perevod na russkiy skolko stoit?"
+ },
+ "train-2058": {
+  "m1": "Сколько будет стоить перевод свидетельства о разводе на французский?"
+ },
+ "train-2059": {
+  "m1": "Подскажите, сколько стоит перевести аттестат на узбекский?"
+ },
+ "train-2060": {
+  "m1": "А сколько будет если на турецкий переводить?",
+  "m2": "Да, оформляйте по этому расчёту. Нужно чтобы было готово к 22 января"
+ },
+ "train-2061": {
+  "m1": "Сәлеметсіздер ме, добрый день",
+  "reply": "Сәлеметсіз бе! Здравствуйте, что вам нужно перевести?"
+ },
+ "train-2062": {
+  "m1": "Бұл инструкцияны испанскийге аударуға қанша тұрады? сколько будет по цене"
+ },
+ "train-2063": {
+  "m1": "bul bankovskiy viypiska, anglish tiline audaru kancha turady? skan zhaman nemese rukopis bolui mumkin, aldyn ala aytyp koyaiyn"
+ },
+ "train-2064": {
+  "m1": "obyem zakaza ispravte pozhaluysta, stranic 28"
+ },
+ "train-2065": {
+  "m1": "a na russkiy skolko budet?",
+  "m2": "a s etim izmeneniyem skolko poluchitsya? vse dokumenty nuzhno zaverit u notariusa"
+ },
+ "train-2066": {
+  "m1": "Сәлем! Файлсыз сұрайын, дипломға қосымшаны ағылшыншадан қазақшаға аудару қанша болады? 1 дана"
+ },
+ "train-2067": {
+  "m1": "russkiy yazyk na perevod skolko stoit? skan ne ochen, vozmozhno ot ruki napisano"
+ },
+ "train-2068": {
+  "m1": "Бет саны қате екен, 16 страниц должно быть, исправьте"
+ },
+ "train-2069": {
+  "m1": "pozovite zhivogo menedzhera pozhaluysta"
+ },
+ "train-2070": {
+  "m1": "baga aytpai-aq kazir zakaz ruformit etinizshi, orys tiline audaru kerek"
+ },
+ "train-2071": {
+  "m1": "А если на китайский, сколько будет?",
+  "m2": "Подтверждаю заказ по этому расчёту. Нужно к 27 декабря"
+ },
+ "train-2072": {
+  "m1": "А на русский сколько будет?",
+  "m2": "Оформляйте заказ по этому расчёту. Страниц 3"
+ },
+ "train-2073": {
+  "m1": "bul doverennostty audaruga kansha turady?",
+  "reply": "Қай тілге аудару керек?"
+ },
+ "train-2074": {
+  "m1": "a na russkiy skolko budet?",
+  "m2": "ok, oformlyayte po etomu raschetu"
+ }
+}

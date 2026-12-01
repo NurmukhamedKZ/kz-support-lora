@@ -1,0 +1,110 @@
+{
+ "train-1325": {
+  "m1": "bagasy qansha bolady? oryssha audaru kerek",
+  "m2": "ofis qaida ornalasqan?",
+  "reply": "Ofisimiz Almatyda, Primernaya köshesi, 1. Jumys uaqyty du–juma 9:00–18:00."
+ },
+ "train-1326": {
+  "m1": "Сәлем, осы справканың английский тілге аударма бағасы қанша? Бүгін керек еді, сегодня же надо",
+  "reply": null
+ },
+ "train-1327": {
+  "m1": "salem, menin audarmam dayyn ba? nemese qazir qayda ekenin aityp berseniz",
+  "reply": null
+ },
+ "train-1328": {
+  "m1": "Салеметсиздер ме",
+  "reply": "Сәлеметсіз бе! Не аудару керек?"
+ },
+ "train-1329": {
+  "m1": "salem, prays jibere alasyzdar ma? bagalarynyn tizimi kerek edi",
+  "reply": null
+ },
+ "train-1330": {
+  "m1": "Сәлеметсіз бе, тапсырыстың мерзімін ауыстырайық, бүгіннен 9 күннен кейін дайын болуы керек. Және аудармашыға жазып қойыңызшы: төлнұсқаны кеңсеге өзім әкелемін",
+  "reply": null
+ },
+ "train-1331": {
+  "m1": "Сәлем, тапсырыстың мерзімін өзгертейік, енді сенбіге дайын болсын. Аудармашыға да жазып қойыңыз: төлнұсқаны кеңсеге әкелемін",
+  "reply": null
+ },
+ "train-1332": {
+  "m1": "assalaumagaleykum, menin audarmam dayyn ba, ne qazir qayda?",
+  "reply": null
+ },
+ "train-1333": {
+  "m1": "salem, ustavty agylshynshaga audaru qansha turady?",
+  "m2": "skidka jasai alasyzdar ma, azyraq tomendetsenizder",
+  "reply": null
+ },
+ "train-1334": {
+  "m1": "Здравствуйте, сколько будет стоить перевод на русский?",
+  "m2": "Хорошо, оформляйте заказ по этому расчёту",
+  "reply": null
+ },
+ "train-1335": {
+  "m1": "Сәлем, файлсыз сұрайын, диплом қосымшасын түрік тілінен орысшаға аудару қанша тұрады? 1 дана. Бүгін керек еді",
+  "reply": null
+ },
+ "train-1336": {
+  "m1": "Сәлем, осы жіберген документтерді английский тілге аудару қанша? Және барлығына апостиль керек",
+  "reply": null
+ },
+ "train-1337": {
+  "m1": "Сәлем, ағылшын тіліне аудару қанша тұрады?",
+  "m2": "Жарайды, осы есептеу бойынша рәсімдей беріңіз. 15 ақпанға дейін керек",
+  "reply": null
+ },
+ "train-1338": {
+  "m1": "Сәлем, справка о несудимости перевод қанша тұрады? 1 дана, русскийден китайский тіліне, файл жоқ әзірге",
+  "reply": null
+ },
+ "train-1339": {
+  "m1": "salem, bagasy qansha bolady? kazakshaga audaru kerek",
+  "m2": "azyrak arzandatyp berinizshi, skidka bola ma",
+  "reply": null
+ },
+ "train-1340": {
+  "m1": "Сәлем, аттестат аудару қанша? 3 дана, турецкийден русский тіліне, файл жоқ. Срочно керек, бір тәулікке",
+  "reply": null
+ },
+ "train-1341": {
+  "m1": "salem, bagasy qansha? oryssha audaru kerek",
+  "m2": "ozgerispen qansha bolady? asygys kerek, bir tәulikte",
+  "reply": null
+ },
+ "train-1342": {
+  "m1": "Аудармашыға тілек: аттарды паспорттағыдай жазсын",
+  "reply": null
+ },
+ "train-1343": {
+  "m1": "Сәлем, қазақшаға аудару бағасы қанша?",
+  "m2": "Жарайды, осы есеппен тапсырысты рәсімдеңіз",
+  "reply": null
+ },
+ "train-1344": {
+  "m1": "salemetsiz be, osy kuәlikti dereu rәsimdep zhiberinizshi, orys tiline audaru kerek. bagasyn aitpagan elesiz",
+  "reply": null
+ },
+ "train-1345": {
+  "m1": "salem, qazaqshaga audaru qansha bolady?",
+  "m2": "ok, osy esep boyynsha rasimdey berinizder. better sany 2",
+  "reply": null
+ },
+ "train-1346": {
+  "m1": "Salemetsiz be, prays zhiberip jibere alasyz ba, bagalardyn tizimi kerek edi",
+  "reply": null
+ },
+ "train-1347": {
+  "m1": "Добрый день, сколько стоит перевести эту статью?",
+  "reply": "Подскажите, пожалуйста, на какой язык нужно перевести статью?"
+ },
+ "train-1348": {
+  "m1": "assalaumagaleykum, prays jibere salynyzshy, bagalar tizimi kerek",
+  "reply": null
+ },
+ "train-1349": {
+  "m1": "Здравствуйте, в готовом переводе нашёл ошибки, можете посмотреть?",
+  "reply": null
+ }
+}

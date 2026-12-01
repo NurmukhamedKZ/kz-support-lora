@@ -6,6 +6,7 @@ from kz_support_lora.tools import validate_call
 from kz_support_lora.train_data import (
     build,
     card_problems,
+    filter_train,
     generate_split,
     read_cards,
     similar_pairs,
@@ -96,6 +97,28 @@ def test_mixed_script_word_is_rejected():
     card["gold"] = {"name": "get_price_list", "arguments": {}}
     assert card_problems(card, {"m1": "расимдей саlыныzшы"})
     assert not card_problems(card, {"m1": "PDF-ти жибердим, рахмет"})
+
+
+def test_filter_train(tmp_path):
+    def row(i, text, role="user"):
+        return {"id": i, "messages": [{"role": role, "content": text}]}
+
+    rows = [row(f"t{i}", "рахмет сау болыңыз") for i in range(8)]
+    rows += [row("leak", "Салем, канша турады?"), row("own", "прайс жибер")]
+    for name in ("train", "train_noswap"):
+        (tmp_path / f"{name}.jsonl").write_text(
+            "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows),
+            encoding="utf-8",
+        )
+    test = tmp_path / "test.jsonl"
+    test.write_text(json.dumps(row("x", "салем канша турады")) + "\n", encoding="utf-8")
+
+    assert filter_train(tmp_path, test) == {"kept": 6, "removed": 4, "leaks": 1}
+    kept = [
+        json.loads(x)["id"] for x in (tmp_path / "train.jsonl").read_text().splitlines()
+    ]
+    assert kept == ["t0", "t1", "t2", "t3", "t4", "own"]
+    assert "leak\tпохоже на тест" in (tmp_path / "removed.tsv").read_text()
 
 
 def test_similar_pairs():

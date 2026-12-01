@@ -1,0 +1,48 @@
+{
+ "valid-0027": {
+  "m1": "Сколько будет стоить? Перевод нужен на английский",
+  "m2": "Да, оформляйте по этому расчету"
+ },
+ "valid-0034": {
+  "m1": "Skolko stoit? Perevod nuzhen na russkiy",
+  "m2": "Da, oformlyayte po etomu raschetu. Menya zovut Aliya"
+ },
+ "valid-0050": {
+  "m1": "Kakaya tsena? Perevod na russkiy nado",
+  "m2": "Podtverzhdayu zakaz po etomu raschetu, tam 9 stranits"
+ },
+ "valid-0129": {
+  "m1": "Сколько стоит? Перевести надо на английский",
+  "m2": "А сколько выйдет с изменением? Надо сегодня же"
+ },
+ "valid-0196": {
+  "m1": "Багасы канша? Кытай тилине аудару керек",
+  "m2": "Ия, осы есеп бойынша жасандар. Барлыгы 8 бет"
+ },
+ "valid-0233": {
+  "m1": "Поправьте объем в заказе, там 20 страниц",
+  "m2": ""
+ },
+ "valid-0256": {
+  "m1": "Бул кужаттын аудармасы канша болады? Орыс тилине керек"
+ },
+ "valid-0264": {
+  "m1": "Сколько стоит? Перевод на английский",
+  "m2": "Подтверждаю, оформляйте по этому расчёту"
+ },
+ "valid-0289": {
+  "m1": "Skolko budet stoit? Perevod na russkiy",
+  "m2": "A skolko budet s izmeneniem? Nuzhno notarialnoe zaverenie vseh dokumentov"
+ },
+ "valid-0291": {
+  "m1": "Какая цена? Перевод на английский",
+  "m2": "А сколько будет с изменением? Нужно срочно, за сутки"
+ },
+ "valid-0305": {
+  "m1": "Dobavte pozhelanie perevodchiku: sohranit tablitsy kak v originale"
+ },
+ "valid-0396": {
+  "m1": "Сколько по цене? Нужен перевод на китайский",
+  "m2": "Да, подтверждаю заказ по этому расчету"
+ }
+}

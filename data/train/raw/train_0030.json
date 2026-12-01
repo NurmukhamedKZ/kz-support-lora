@@ -1,0 +1,86 @@
+{
+ "train-0750": {
+  "m1": "Тапсырыс мерзімін ауыстырайық, енді 3 күннен кейін дайын болуы керек. Через 3 дня от сегодняшнего"
+ },
+ "train-0751": {
+  "m1": "Бағасы қанша болады? Түрік тіліне аудару керек",
+  "m2": "Иә, осы есеп бойынша тапсырысты рәсімдеңіз. Көлемі 3 бет"
+ },
+ "train-0752": {
+  "m1": "Здравствуйте, пришлите пожалуйста прайс"
+ },
+ "train-0753": {
+  "m1": "ispravte obyem zakaza pls, stranic 28"
+ },
+ "train-0754": {
+  "m1": "Бағасы қанша? Ағылшын тіліне аудару керек",
+  "m2": "Иә, осы бағамен тапсырыс рәсімдеңіз"
+ },
+ "train-0755": {
+  "m1": "srok pomenyayte pls, endi erteng kerek. Zhane audarmashyga zhazyp koyynyz, originalyn ofiske ozim alyp kelemin"
+ },
+ "train-0756": {
+  "m1": "Добрый день, скиньте прайс-лист пожалуйста"
+ },
+ "train-0757": {
+  "m1": "Нускаулыктын аудармасы канша турады? Испан тилине керек"
+ },
+ "train-0758": {
+  "m1": "bagasy kansha bolady? agylshyn tiline audaru kerek. Zhane barlyk kuzhattarga apostil kerek"
+ },
+ "train-0759": {
+  "m1": "salem, bank vypiskasyn audaru kansha tura? orys tiline kerek, fail zhibermedim әli",
+  "reply": "Sәlem! Audarmanyn bagasyn aitu ushin kuzhattyn failyn nemese suretin zhiberiniz."
+ },
+ "train-0760": {
+  "m1": "bagasy kansha? agylshyn tiline kerek",
+  "m2": "iya osy bagamen tapsyrys rasimdenizder. Atym Daniyar"
+ },
+ "train-0761": {
+  "m1": "Сколько будет стоить? Перевод нужен на русский",
+  "m2": "Да, оформляйте заказ по этому расчёту"
+ },
+ "train-0762": {
+  "m1": "срокты ауыстырыңызшы, ертең дайын болсын"
+ },
+ "train-0763": {
+  "m1": "obyemdy durystanyz, 16 bet"
+ },
+ "train-0764": {
+  "m1": "Сколько стоит перевод этих файлов? Нужен на русский"
+ },
+ "train-0765": {
+  "m1": "jiberilgenin audaru bagasy kansha? agylshyn tiline kerek"
+ },
+ "train-0766": {
+  "m1": "Сәлем! Неке куәлігі 3 дана, ағылшын тілінен орыс тіліне аудару қанша тұрады? Асығыс керек, бір тәулікте"
+ },
+ "train-0767": {
+  "m1": "Сәлем, прайс жібересіздер ме?"
+ },
+ "train-0768": {
+  "m1": "salem, meditsinalyk vypiskany audaru kansha? kazak tiline kerek, fail zhibermedim",
+  "reply": "Sәlem! Bagasyn aitu ushin kuzhattyn failyn nemese suretin zhiberiniz."
+ },
+ "train-0769": {
+  "m1": "Подскажите цену. Перевод на русский",
+  "m2": "Подтверждаю заказ по этому расчёту"
+ },
+ "train-0770": {
+  "m1": "Оформите сразу заказ пожалуйста, цену ещё не называли. Перевод на английский"
+ },
+ "train-0771": {
+  "m1": "Здравствуйте, хочу заказать перевод документа",
+  "m2": "Оформите пожалуйста заказ, файл пока не буду присылать",
+  "reply": "Без файла заказ оформить не получится, пожалуйста, пришлите файл."
+ },
+ "train-0772": {
+  "m1": "Bagasy kansha? Turik tiline audaru kerek, 1 kunde asygys kerek"
+ },
+ "train-0773": {
+  "m1": "Сколько будет стоить перевод на английский? Нужно срочно, за сутки"
+ },
+ "train-0774": {
+  "m1": "Tuuu turaly kuәlіktі audaru kansha? Ispan tiline kerek"
+ }
+}

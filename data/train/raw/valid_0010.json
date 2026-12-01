@@ -1,0 +1,84 @@
+{
+ "valid-0251": {
+  "m1": "Бұл справканы китайский тіліне аударса қанша тұрады? Бүгін керек еді срочно"
+ },
+ "valid-0252": {
+  "m1": "zdravstvuyte, moy perevod uzhe gotov? ili gde on seychas"
+ },
+ "valid-0253": {
+  "m1": "Агылшын тилине аударса канша турады?",
+  "m2": "Ия, осы есеп бойынша тапсырыс расимдей салыныз"
+ },
+ "valid-0254": {
+  "m1": "Сколько будет стоить перевод присланного на английский? Нужно сегодня же"
+ },
+ "valid-0255": {
+  "m1": "Қытай тіліне аударса қанша болады?",
+  "m2": "Иә, осы расчет бойынша оформляйте. 1 февральға дейін керек"
+ },
+ "valid-0256": {
+  "m1": "Орысшаға аударса канша турады?"
+ },
+ "valid-0257": {
+  "m1": "Заказдың сроғын ауыстырайын, жаңа срок воскресенье. Және переводчикке жазып қойыңыз: оригиналды офиске әкелемін"
+ },
+ "valid-0258": {
+  "m1": "skolko stoit perevod na angliyskiy?"
+ },
+ "valid-0259": {
+  "m1": "skolko budet perevod voditelskogo udostovereniya na uzbekskiy"
+ },
+ "valid-0260": {
+  "m1": "Сколько стоит перевод на турецкий?"
+ },
+ "valid-0261": {
+  "m1": "Саламатсыз, кужатты аудартайын деп едим",
+  "m2": "Онда тапсырысты расимдей салыныз, файл жибермеймин",
+  "reply": "Файлды жиберинизши, онсыз тапсырысты расимдей алмаймыз."
+ },
+ "valid-0262": {
+  "m1": "Казакша аударса канша болады? Барлык кужатка апостиль керек"
+ },
+ "valid-0263": {
+  "m1": "Оформите сразу заказ пожалуйста, цену мне ещё не называли. Перевод на турецкий"
+ },
+ "valid-0264": {
+  "m1": "А сколько стоит? Перевод нужен на английский",
+  "m2": "Да, подтверждаю заказ по этому расчёту"
+ },
+ "valid-0265": {
+  "m1": "Здравствуйте, сколько стоит перевод инструкции к оборудованию на русский? Файл я пока не отправлял",
+  "reply": "Пришлите, пожалуйста, файл или фото документа."
+ },
+ "valid-0266": {
+  "m1": "skolko budet perevod diploma na arabskiy"
+ },
+ "valid-0267": {
+  "m1": "zdravstvuyte, prishlite pozhaluysta prays"
+ },
+ "valid-0268": {
+  "m1": "skolko stoit perevod na angliyskiy? srazu predupredayu skan plokhoy ili tekst rukopisnyy"
+ },
+ "valid-0269": {
+  "m1": "ya peredumal, teper perevod nuzhen na russkiy"
+ },
+ "valid-0270": {
+  "m1": "oformite srazu zakaz pozhaluysta, cenu mne eshe ne nazyvali. perevod na angliyskiy"
+ },
+ "valid-0271": {
+  "m1": "skolko stoit perevod na kazakhskiy?"
+ },
+ "valid-0272": {
+  "m1": "Подскажите, сколько стоит перевести?",
+  "reply": "На какой язык нужно перевести документ?"
+ },
+ "valid-0273": {
+  "m1": "Договор арендасын немецкий тіліне аударса қанша тұрады?"
+ },
+ "valid-0274": {
+  "m1": "peredumal po yazyku, teper nuzhen kitayskiy"
+ },
+ "valid-0275": {
+  "m1": "pomenyay srok zakaza, novyy srok 20 yanvarya. i zapishi perevodchiku, original privezu v ofis"
+ }
+}

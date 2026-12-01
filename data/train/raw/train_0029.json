@@ -1,0 +1,93 @@
+{
+ "train-0725": {
+  "m1": "rahmet, sau bolynyz",
+  "reply": "Sau bolynyz, jaqsy kun tileymiz!"
+ },
+ "train-0726": {
+  "m1": "а сколько будет стоить перевод?",
+  "reply": "На какой язык нужно перевести документ?"
+ },
+ "train-0727": {
+  "m1": "Здравствуйте, хочу заказать перевод документа",
+  "m2": "оформите мне заказ пожалуйста, файл пока не буду присылать",
+  "reply": "Без файла или фото документа оформить заказ не получится. Пришлите, пожалуйста, файл."
+ },
+ "train-0728": {
+  "m1": "Baghasy qansha? Agylshyn tiline audaru kerek",
+  "m2": "Siz qanshaga deyin zhumys istejsizder?",
+  "reply": "Biz dushenbi-zhuma aralygynda 9:00-den 18:00-ge deyin zhumys istejmiz."
+ },
+ "train-0729": {
+  "m1": "Zdravstvuyte, v gotovom perevode oshibki est, posmotrite pozhaluysta"
+ },
+ "train-0730": {
+  "m1": "Переводчику пожелание: печати и штампы тоже переведите"
+ },
+ "train-0731": {
+  "m1": "Саламатсыздар ма, прайсын жибересиздерши, бага тизими керек еди"
+ },
+ "train-0732": {
+  "m1": "Бағасы қанша? Ағылшын тіліне аударғым келеді",
+  "m2": "Офис қайда орналасқан?",
+  "reply": "Біздің офис Алматыда, Примерная к-сі, 1 мекенжайында орналасқан."
+ },
+ "train-0733": {
+  "m1": "Құны қанша болады? Ағылшын тіліне керек еді",
+  "m2": "Сіздер сағат нешеге дейін жұмыс істейсіздер?",
+  "reply": "Біз дүйсенбіден жұмаға дейін 9:00-ден 18:00-ге дейін жұмыс істейміз."
+ },
+ "train-0734": {
+  "m1": "Сәлеметсіздер ме, біздің компания үшін ай сайынғы договор на переводы жасауға бола ма?"
+ },
+ "train-0735": {
+  "m1": "Свидетельство о разводе аудару қанша тұрады? Өзбек тіліне керек еді"
+ },
+ "train-0736": {
+  "m1": "Канша болады? Кытай тилине аудару керек",
+  "m2": "Макул, осы есеп бойынша тапсырысты растаймын"
+ },
+ "train-0737": {
+  "m1": "Здравствуйте, пришлите прайс пожалуйста"
+ },
+ "train-0738": {
+  "m1": "Audarmashyga tilek: attar pasportta qalaj zhazylsa solaj zhazylsyn"
+ },
+ "train-0739": {
+  "m1": "Саламатсыздар ма",
+  "reply": "Саламатсыз ба! Не аудару керек еді?"
+ },
+ "train-0740": {
+  "m1": "Қанша тұрады? Түрік тіліне перевод керек",
+  "m2": "Растаймын, заказ по этому расчёту. Менің атым Тимур"
+ },
+ "train-0741": {
+  "m1": "Qansha turady? Oryssha audaru kerek",
+  "m2": "Osy esep boiynsha tapsyrysty rastaimyn"
+ },
+ "train-0742": {
+  "m1": "Zdravstvuyte, bez faila sprashivayu: skolko stoit perevod svidetelstva o brake, 2 shtuki, s kitayskogo na russkiy? Nuzhno notarialnoe zaverenie vseh dokumentov"
+ },
+ "train-0743": {
+  "m1": "Skolko stoit? Perevod na russkiy nuzhen",
+  "m2": "Podtverzhdayu zakaz po etomu raschetu. Gotovo nuzhno k 26 fevralya"
+ },
+ "train-0744": {
+  "m1": "Здравствуйте, хочу изменить заказ. Передумал насчёт языка, лучше на английский"
+ },
+ "train-0745": {
+  "m1": "Srazu oformite zakaz pozhaluysta, perevod na russkiy"
+ },
+ "train-0746": {
+  "m1": "Zdravstvuyte, hochu izmenit zakaz, novyj srok 14 marta"
+ },
+ "train-0747": {
+  "m1": "А сколько будет стоить перевод этих файлов на турецкий?"
+ },
+ "train-0748": {
+  "m1": "Менин аудармам дайын ба, казир кайда екен?"
+ },
+ "train-0749": {
+  "m1": "Канша турады? Агылшын тилине керек",
+  "m2": "Растаймын, тапсырысты осы есеп бойынша. Беттери 7 екен"
+ }
+}

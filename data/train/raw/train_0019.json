@@ -1,0 +1,91 @@
+{
+ "train-0450": {
+  "m1": "ustavty turik tiline audaru kerek",
+  "m2": "al bagasy kancha turady?"
+ },
+ "train-0451": {
+  "m1": "audarmada kate kop eken, daiyn audarmany kaita karap shygynyzshy"
+ },
+ "train-0452": {
+  "m1": "Рахмет, сау болыңыз!",
+  "reply": "Сау болыңыз, жақсы күн!"
+ },
+ "train-0453": {
+  "m1": "Тірі менеджерді шақырыңызшы, адаммен сөйлесейін"
+ },
+ "train-0454": {
+  "m1": "Здравствуйте, сколько будет стоить перевод на китайский?",
+  "m2": "Да, оформляйте заказ по этому расчёту. Меня зовут Алия."
+ },
+ "train-0455": {
+  "m1": "Рахмет, сау болыңыз!",
+  "reply": "Сау болыңыз, жақсы күн!"
+ },
+ "train-0456": {
+  "m1": "zhiberilgen kuzhattardy agylshynga audaruga kancha turady"
+ },
+ "train-0457": {
+  "m1": "Қазақшаға аударыңыздар, сразу заказ рәсімдеп жіберіңізші, бағасын әлі айтқан жоқсыздар"
+ },
+ "train-0458": {
+  "m1": "Турецкийге аударсақ қанша болады?",
+  "m2": "Скидка жасай аласыздар ма?"
+ },
+ "train-0459": {
+  "m1": "Сколько будет стоить перевод на английский?",
+  "m2": "А скидку можно сделать?"
+ },
+ "train-0460": {
+  "m1": "kytaisha audarsa kancha bolady",
+  "m2": "Ia, osy esepteu boiynsha tapsyrys rasimdenyz. Menin atym Aliya"
+ },
+ "train-0461": {
+  "m1": "Түрік тіліне аударғанда қанша тұрады?",
+  "m2": "Иә, осы есептеу бойынша тапсырыс рәсімдеңіз."
+ },
+ "train-0462": {
+  "m1": "Здравствуйте, подскажите цену перевода двух водительских удостоверений с русского на английский. Файла пока нет"
+ },
+ "train-0463": {
+  "m1": "salem, bank vypiskasyn oryscha audaru kancha turady? faily zhok kazir",
+  "reply": "Құжаттың файлын немесе фотосын жіберіңізші."
+ },
+ "train-0464": {
+  "m1": "salem, dokument perevodyn zakazat kerek edi",
+  "m2": "zakazdy ret oformit etinizshi, faily zhok",
+  "reply": "Файлсыз тапсырысты рәсімдеу мүмкін емес, құжаттың файлын немесе фотосын жіберіңізші."
+ },
+ "train-0465": {
+  "m1": "bagalar tizimin zhiberinizshi, prais bar ma"
+ },
+ "train-0466": {
+  "m1": "zhiberilgen kuzhattardy agylshyn tiline audarsa kancha bolady"
+ },
+ "train-0467": {
+  "m1": "Ағылшынға аударғанда қанша болады?",
+  "m2": "Иә, осы есептеу бойынша рәсімдеңіз. Маған ертең керек."
+ },
+ "train-0468": {
+  "m1": "zdravstvuite, skolko stoit perevod 3 attestatov s russkogo na angliyskiy? fayla poka net. nuzhno srochno, za sutki"
+ },
+ "train-0469": {
+  "m1": "Сколько стоит перевод на русский? Предупреждаю, скан плохой, а текст местами от руки"
+ },
+ "train-0470": {
+  "m1": "menin audarmam dayyn ba, kazir kayda?"
+ },
+ "train-0471": {
+  "m1": "bul audarmaga kancha turady?",
+  "reply": "Қай тілге аудару керек?"
+ },
+ "train-0472": {
+  "m1": "Сколько будет стоить перевод на английский?",
+  "m2": "Да, оформляйте заказ по этому расчёту. Меня зовут Алия."
+ },
+ "train-0473": {
+  "m1": "tapsyrystagy bet sany 9 bolu kerek, dұrystap koiynyzshy"
+ },
+ "train-0474": {
+  "m1": "men audaru tilin ozgertkim keledi, endi kazak tiline audaru kerek"
+ }
+}

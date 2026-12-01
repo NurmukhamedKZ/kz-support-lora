@@ -1,0 +1,85 @@
+{
+ "train-2250": {
+  "m1": "salem",
+  "reply": "Сәлеметсіз бе! Что нужно перевести?"
+ },
+ "train-2251": {
+  "m1": "Жіберген құжаттарды қытай тіліне аударудың бағасы қанша?"
+ },
+ "train-2252": {
+  "m1": "salem, moi perevod ustava kompanii gotov uzhe? ili na kakom on etape"
+ },
+ "train-2253": {
+  "m1": "zdravstvuyte, nuzhno perevesti dogovor arendy na turetskiy",
+  "m2": "a skolko eto budet stoit?"
+ },
+ "train-2254": {
+  "m1": "skolko stoit perevod na kitayskiy?",
+  "m2": "a ofis vash gde nahoditsya?",
+  "reply": "Офис находится в Алматы, ул. Примерная, 1. Работаем пн–пт с 9:00 до 18:00."
+ },
+ "train-2255": {
+  "m1": "Здравствуйте, пришлите пожалуйста прайс"
+ },
+ "train-2256": {
+  "m1": "Сәлем, тірі менеджерді шақырып берсеңіз бола ма?"
+ },
+ "train-2257": {
+  "m1": "assalaumagaleykum, prays jibere alasyzdar ma?"
+ },
+ "train-2258": {
+  "m1": "rahmet, sau bolynyz",
+  "reply": "Рақмет! Сау болыңыз."
+ },
+ "train-2259": {
+  "m1": "nemetsky tilge audarsa kansha turady? nauchnaya statya"
+ },
+ "train-2260": {
+  "m1": "Сәлем, осы жіберген құжаттарды русский языкка аударуға қанша тұрады?"
+ },
+ "train-2261": {
+  "m1": "srokty 15 dekabrga auystyryp koyynyzshy. jane perevodchikke jazyp koyynyz, originalyn ofiske ozim alyp kelemin"
+ },
+ "train-2262": {
+  "m1": "Көлемін дұрыстап қойыңызшы, страница 3 болады"
+ },
+ "train-2263": {
+  "m1": "Сәлеметсіз бе, файлсыз ғана сұрайын, дипломды орыс тілінен қытай тіліне аударуға қанша тұрады? 1 дана. Және бәрін нотариус арқылы растау керек"
+ },
+ "train-2264": {
+  "reply": "Файлды жіберіңізші, онсыз тапсырысты рәсімдей алмаймыз."
+ },
+ "train-2265": {
+  "m1": "salemetsiz be, zhai menedzherdi shakyryp berinizshi"
+ },
+ "train-2266": {
+  "m1": "assalomalaykum",
+  "reply": "Сәлеметсіз бе! Что нужно перевести?"
+ },
+ "train-2267": {
+  "m1": "salem, faylsyz ak surayyn, zhekesibasy kuәlik 1 dana, oryssha-dan kytayshaga audaru kansha turady?"
+ },
+ "train-2268": {
+  "m1": "salem, bul perevod skolko stoit?"
+ },
+ "train-2269": {
+  "m1": "zdravstvuyte, skolko stoit perevod etogo na kitayskiy? nujno segodnya je"
+ },
+ "train-2270": {
+  "m1": "salem, nuzhno perevesti spravku o nesudimosti na kazahskiy",
+  "m2": "skolko stoit?"
+ },
+ "train-2271": {
+  "m1": "Алдында басқа айтқанмын ғой, енді аударма тілі русский болсын, ауыстырып қойыңызшы"
+ },
+ "train-2272": {
+  "m1": "salem, fayl jok, bagasyn bilgim keledi: 2 voditelskoe udostoverenie, russkiy tilinen turik tiline. skan nashar nemese tekst koldan jazylgan bolwy mumkin"
+ },
+ "train-2273": {
+  "m1": "turetskiyge audarsa kansha bolady",
+  "m2": "zharaydy, osy raschet boyynsha zakazdy rasimdenizder"
+ },
+ "train-2274": {
+  "m1": "salem, kazakhshaga audaru kerek, zakazdy birden rasimdey salynyzshi"
+ }
+}
