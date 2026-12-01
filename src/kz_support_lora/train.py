@@ -153,6 +153,11 @@ def main() -> None:
         processing_class=tokenizer,
         peft_config=lora,
     )
+    # TRL переводит адаптеры QLoRA в bfloat16, а T4 обучает в fp16: градиенты в
+    # bfloat16 ломают масштабирование ("_amp_foreach_non_finite_check... BFloat16").
+    for parameter in trainer.model.parameters():
+        if parameter.requires_grad:
+            parameter.data = parameter.data.float()
     trainer.train()
     print("лучший eval_loss:", trainer.state.best_metric)
     trainer.model.save_pretrained(args.out / "adapter")
