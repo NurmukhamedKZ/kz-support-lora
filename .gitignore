@@ -20,3 +20,8 @@ CLAUDE.md
 
 # Card previews
 data/preview*.md
+
+# Filled by writers; published after consent
+data/live/*.csv
+data/live/test.jsonl
+data/synth/prompt_*.txt
