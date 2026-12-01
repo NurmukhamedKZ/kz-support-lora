@@ -1,4 +1,4 @@
-"""Каноническая форма вызова: коды языков и значения по умолчанию.
+"""Каноническая форма вызова: коды языков, имена и значения по умолчанию.
 
 Алиасы языков — из прода (`app/language_codes.py`).
 """
@@ -33,6 +33,22 @@ _ALIASES = {
     "german": "de",
 }
 
+# Имена из генератора карточек: клиент пишет их латиницей или по-казахски, и оба
+# написания правильны.
+_NAME_SPELLINGS = {
+    "Айгерим": ("айгерім", "aigerim", "aygerim"),
+    "Данияр": ("daniyar", "daniiar"),
+    "Мадина": ("madina",),
+    "Ерлан": ("erlan", "yerlan"),
+    "Алия": ("әлия", "aliya", "aliia", "alia"),
+    "Тимур": ("тімур", "timur"),
+}
+_NAMES = {
+    spelling: name
+    for name, spellings in _NAME_SPELLINGS.items()
+    for spelling in (name.lower(), *spellings)
+}
+
 # Для update_order значений по умолчанию нет: отсутствие поля значит «не менять».
 DEFAULTS = {
     "calculate_quote": {
@@ -58,6 +74,13 @@ def normalize_lang(value):
     return _ALIASES.get(cleaned, cleaned)
 
 
+def normalize_name(value):
+    """Написание известного имени → русское. Незнакомое остаётся как есть."""
+    if not isinstance(value, str):
+        return value
+    return _NAMES.get(value.strip().lower(), value.strip())
+
+
 def _normalize_langs(fields: dict) -> dict:
     return {
         key: normalize_lang(value) if key in ("source_lang", "target_lang") else value
@@ -80,4 +103,6 @@ def canonicalize(call: dict) -> dict:
             _normalize_langs(item) if isinstance(item, dict) else item
             for item in arguments["items"]
         ]
+    if "client_name" in arguments:
+        arguments["client_name"] = normalize_name(arguments["client_name"])
     return {"name": name, "arguments": {**DEFAULTS.get(name, {}), **arguments}}

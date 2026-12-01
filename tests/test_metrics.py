@@ -101,6 +101,15 @@ def test_exact_match_rejects(gold, pred):
     assert not exact(gold, *pred)
 
 
+@pytest.mark.parametrize(
+    ("written", "same"),
+    [("Erlan", True), (" yerlan ", True), ("ерлан", True), ("Ерлен", False)],
+)
+def test_client_name_spellings(written, same):
+    gold = with_args(ORDER, client_name="Ерлан")
+    assert exact(gold, with_args(ORDER, client_name=written)) is same
+
+
 def test_valid_is_checked_on_raw_answer():
     row = score(quote(PAGES), [quote({**PAGES, "source_lang": "kazakh"})], [])
     assert row["exact"] and row["valid"] is False

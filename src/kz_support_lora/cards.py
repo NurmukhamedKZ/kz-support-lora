@@ -230,20 +230,29 @@ class _Card:
         )
         self.reply("quote", total=total, ready=ready.isoformat())
 
-    def deadline(self) -> tuple[str, str]:
-        """(как клиент называет срок, дата ГГГГ-ММ-ДД)."""
-        kind = self.rng.choice(["weekday", "date", "in_days", "tomorrow"])
-        days = {
-            "weekday": self.rng.randint(2, 6),
-            "date": self.rng.randint(3, 20),
-            "in_days": self.rng.randint(2, 9),
-            "tomorrow": 1,
-        }[kind]
+    def deadline(self, not_before: date | None = None) -> tuple[str, str]:
+        """(как клиент называет срок, дата ГГГГ-ММ-ДД).
+
+        `not_before` — дата готовности из расчёта: срок раньше неё сделал бы
+        правильный ответ спорным.
+        """
+        minimum = (not_before - self.today).days if not_before else 1
+        ranges = {
+            "weekday": (2, 6),
+            "date": (3, 20),
+            "in_days": (2, 9),
+            "tomorrow": (1, 1),
+        }
+        kind = self.rng.choice(
+            [k for k, (_, high) in ranges.items() if high >= minimum]
+        )
+        low, high = ranges[kind]
+        days = self.rng.randint(max(low, minimum), high)
         day = self.today + timedelta(days=days)
         phrase = {
             "weekday": f"день недели «{WEEKDAYS[day.weekday()]}», без числа",
             "date": f"{day.day} {MONTHS[day.month - 1]}",
-            "in_days": f"дней от сегодня: {days}",
+            "in_days": f"готово должно быть через {days} дн. после сегодняшнего дня",
             "tomorrow": "завтра",
         }[kind]
         return phrase, day.isoformat()
@@ -415,7 +424,7 @@ def create_two_files(c):
 
 def create_with_deadline(c):
     arguments, task = _confirmed_order(c)
-    phrase, day = c.deadline()
+    phrase, day = c.deadline(not_before=c.last_quote[1])
     return (
         _call("create_order", **arguments, deadline=day),
         f"{task} Назови срок, к которому нужно: {phrase}.",
@@ -494,7 +503,10 @@ def update_volume(c):
 def update_deadline_and_comment(c):
     gold, task = update_deadline(c)
     gold["arguments"]["brief"] = "оригинал привезу в офис"
-    return gold, f"{task} Ещё добавь: оригинал привезёшь в офис."
+    return (
+        gold,
+        f"{task} Ещё попроси записать для переводчика: оригинал привезёшь в офис.",
+    )
 
 
 def _escalate(reason: str, task: str):

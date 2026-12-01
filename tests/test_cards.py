@@ -1,4 +1,5 @@
 import json
+import re
 from collections import Counter
 from datetime import date
 
@@ -83,6 +84,14 @@ def test_order_rules():
             assert card["files"]
         if card["class"] == "update_order":
             assert "статус draft" in system
+
+
+def test_deadline_not_before_ready_date():
+    for card in CARDS:
+        if card["situation"] == "create_with_deadline":
+            system = card["messages"][0]["content"]
+            ready = re.search(r"готовность (\d{4}-\d\d-\d\d)", system).group(1)
+            assert card["gold"]["arguments"]["deadline"] >= ready, card["id"]
 
 
 def test_render_and_preview():
