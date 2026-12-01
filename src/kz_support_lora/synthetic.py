@@ -75,7 +75,12 @@ def collect(directory: Path = SYNTH_DIR) -> tuple[list[dict], list[str]]:
     examples, found = [], []
     lines = (directory / "cards.jsonl").read_text(encoding="utf-8").splitlines()
     for card in map(json.loads, lines):
-        card_texts = texts.get(card["id"], {})
+        # модель может вернуть null или не строку: это «пусто»
+        card_texts = {
+            key: value
+            for key, value in texts.get(card["id"], {}).items()
+            if isinstance(value, str)
+        }
         card_problems = problems(card, card_texts)
         found += card_problems
         if not card_problems:

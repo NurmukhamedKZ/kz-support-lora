@@ -22,3 +22,7 @@ def test_export_and_import(tmp_path):
     examples, found = collect(tmp_path)
     assert [e["id"] for e in examples] == [card["id"]]
     assert len(found) >= SIZE - 1
+
+    answer[card["id"]] = dict.fromkeys(answer[card["id"]])
+    (tmp_path / "answer_01.json").write_text(json.dumps(answer), encoding="utf-8")
+    assert collect(tmp_path)[0] == []
