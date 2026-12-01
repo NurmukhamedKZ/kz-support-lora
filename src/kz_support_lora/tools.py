@@ -75,6 +75,7 @@ ESCALATION_REASONS = [
     "service_not_in_price",
     "complaint",
     "wants_human",
+    "order_change",
 ]
 
 _LANG = {
@@ -204,7 +205,7 @@ TOOLS = [
     _tool(
         "escalate_to_manager",
         "Передаёт диалог менеджеру: скидка, услуга или языковая пара вне прайса, жалоба, "
-        "клиент просит человека, правка опубликованного заказа.",
+        "клиент просит человека, правка опубликованного заказа (order_change).",
         {
             "properties": {"reason": {"type": "string", "enum": ESCALATION_REASONS}},
             "required": ["reason"],

@@ -17,3 +17,6 @@ CLAUDE.md
 
 # Answer key for planted review bugs
 .review_key.md
+
+# Card previews
+data/preview*.md

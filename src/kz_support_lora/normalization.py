@@ -3,7 +3,7 @@
 Алиасы языков — из прода (`app/language_codes.py`).
 """
 
-_RU_NAMES = {
+RU_NAMES = {
     "en": "английский", "tr": "турецкий", "de": "немецкий", "fr": "французский",
     "es": "испанский", "it": "итальянский", "pt": "португальский", "pl": "польский",
     "cs": "чешский", "bg": "болгарский", "hu": "венгерский", "ro": "румынский",
@@ -18,8 +18,8 @@ _RU_NAMES = {
 }  # fmt: skip
 
 _ALIASES = {
-    **{code: code for code in _RU_NAMES},
-    **{name: code for code, name in _RU_NAMES.items()},
+    **{code: code for code in RU_NAMES},
+    **{name: code for code, name in RU_NAMES.items()},
     "kazakh": "kk",
     "kz": "kk",
     "russian": "ru",
