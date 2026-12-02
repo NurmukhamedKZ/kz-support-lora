@@ -211,7 +211,7 @@ def main() -> None:
         session = gr.State(Session)
         with gr.Row():
             with gr.Column():
-                chat = gr.Chatbot(type="messages", height=380)
+                chat = gr.Chatbot(height=380)
                 text = gr.Textbox(
                     label="Сообщение клиента",
                     placeholder="салем, дипломды агылшыншага аудару канша турады?",
