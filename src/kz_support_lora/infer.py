@@ -128,12 +128,33 @@ def claude_generate(messages: list[dict]) -> dict:
     return claude_call(system, f"{transcript(messages[1:])}\n\nСделай следующий шаг.")
 
 
-def render_prompt(tokenizer, messages: list[dict], **kwargs):
+COMPACT_HEADER = (
+    "Менеджер бюро переводов. Один следующий шаг: вызови инструмент или ответь текстом."
+)
+
+
+def compact_messages(messages: list[dict]) -> list[dict]:
+    """Короткий вход для обученной модели: только контекст клиента и переписка.
+
+    Правила, прайс и схемы одинаковы во всех примерах, модель выучивает их из
+    данных (SPEC «Короткий вход»). Контекст — последний блок системного промпта.
+    """
+    context = messages[0]["content"].rsplit("\n\n", 1)[1]
+    return [
+        {"role": "system", "content": f"{COMPACT_HEADER}\n{context}"},
+        *messages[1:],
+    ]
+
+
+def render_prompt(tokenizer, messages: list[dict], compact: bool = False, **kwargs):
     """Токены промпта по шаблону модели. Единственное место: обучение и замер
     обязаны видеть одинаковый промпт."""
+    if compact:
+        messages, kwargs["tools"] = compact_messages(messages), None
+    else:
+        kwargs["tools"] = TOOLS
     return tokenizer.apply_chat_template(
         _dict_arguments(messages),
-        tools=TOOLS,
         add_generation_prompt=True,
         return_dict=True,
         enable_thinking=False,  # Qwen3-1.7B иначе пишет рассуждения
@@ -143,7 +164,7 @@ def render_prompt(tokenizer, messages: list[dict], **kwargs):
     )
 
 
-def hf_generator(model_name: str, adapter: str | None):
+def hf_generator(model_name: str, adapter: str | None, compact: bool = False):
     """transformers в 4 битах (NF4). Библиотеки GPU ставятся только в Colab."""
     import torch
     import transformers
@@ -165,9 +186,9 @@ def hf_generator(model_name: str, adapter: str | None):
     model.eval()
 
     def generate(messages: list[dict]) -> dict:
-        inputs = render_prompt(tokenizer, messages, return_tensors="pt").to(
-            model.device
-        )
+        inputs = render_prompt(
+            tokenizer, messages, compact=compact, return_tensors="pt"
+        ).to(model.device)
         output = model.generate(
             **inputs, max_new_tokens=MAX_NEW_TOKENS, do_sample=False
         )
@@ -208,7 +229,7 @@ def output_format(model_name: str) -> str:
 
 def run(examples: list[dict], out: Path, generate, tag: dict, block: str = "") -> None:
     done = read_jsonl(out)
-    if any({k: row[k] for k in tag} != tag for row in done):
+    if any({k: row.get(k) for k in tag} != tag for row in done):
         raise SystemExit(f"{out} записан с другими настройками, укажите другой файл")
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(
@@ -244,6 +265,12 @@ def main() -> None:
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--adapter")
     parser.add_argument("--fewshot", action="store_true")
+    parser.add_argument(
+        "--prompt",
+        choices=["full", "compact"],
+        default="full",
+        help="compact — вход обученной модели: только контекст и переписка",
+    )
     parser.add_argument("--limit", type=int)
     args = parser.parse_args()
 
@@ -256,12 +283,13 @@ def main() -> None:
     generate = (
         claude_generate
         if args.model == "claude"
-        else hf_generator(args.model, args.adapter)
+        else hf_generator(args.model, args.adapter, args.prompt == "compact")
     )
     tag = {
         "model": args.model,
         "adapter": args.adapter,
         "fewshot": args.fewshot,
+        "prompt": args.prompt,
         "format": output_format(args.model),
     }
     run(examples, args.out, generate, tag, block)
