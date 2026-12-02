@@ -1,0 +1,51 @@
+"""Готовит папку ядра Kaggle для одного эксперимента.
+
+    python kaggle_runs/make.py noswap --train train_noswap
+    python kaggle_runs/make.py qwen1p7b --model Qwen/Qwen3-1.7B
+    python kaggle_runs/make.py n500 --limit 500
+"""
+
+import argparse
+import json
+from pathlib import Path
+
+USER = "nurmukhamedashekey"
+
+parser = argparse.ArgumentParser()
+parser.add_argument("name")
+parser.add_argument("--model", default="Qwen/Qwen3-4B-Instruct-2507")
+parser.add_argument("--train", default="train", help="файл в data/train без .jsonl")
+parser.add_argument("--limit", type=int)
+parser.add_argument("--epochs", type=int, default=3)
+args = parser.parse_args()
+
+here = Path(__file__).parent
+out = here / args.name
+out.mkdir(exist_ok=True)
+config = {
+    "name": args.name,
+    "model": args.model,
+    "train": args.train,
+    "limit": args.limit,
+    "epochs": args.epochs,
+}
+code = (here / "template.py").read_text(encoding="utf-8")
+(out / "train_main.py").write_text(
+    code.replace("__CONFIG__", repr(config)), encoding="utf-8"
+)
+metadata = {
+    "id": f"{USER}/kz-support-lora-{args.name}",
+    "title": f"kz-support-lora-{args.name}",
+    "code_file": "train_main.py",
+    "language": "python",
+    "kernel_type": "script",
+    "is_private": True,
+    "enable_gpu": True,
+    "enable_internet": True,
+    "dataset_sources": [],
+    "competition_sources": [],
+    "kernel_sources": [],
+    "model_sources": [],
+}
+(out / "kernel-metadata.json").write_text(json.dumps(metadata, indent=2), encoding="utf-8")
+print(out)
