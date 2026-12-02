@@ -3,6 +3,7 @@
     python kaggle_runs/make.py noswap --train train_noswap
     python kaggle_runs/make.py qwen1p7b --model Qwen/Qwen3-1.7B
     python kaggle_runs/make.py n500 --limit 500
+    python kaggle_runs/make.py kazllm --baseline --model issai/LLama-3.1-KazLLM-1.0-8B
 """
 
 import argparse
@@ -17,6 +18,7 @@ parser.add_argument("--model", default="Qwen/Qwen3-4B-Instruct-2507")
 parser.add_argument("--train", default="train", help="файл в data/train без .jsonl")
 parser.add_argument("--limit", type=int)
 parser.add_argument("--epochs", type=int, default=3)
+parser.add_argument("--baseline", action="store_true", help="замер без обучения")
 args = parser.parse_args()
 
 here = Path(__file__).parent
@@ -29,7 +31,8 @@ config = {
     "limit": args.limit,
     "epochs": args.epochs,
 }
-code = (here / "template.py").read_text(encoding="utf-8")
+template = "baseline_template.py" if args.baseline else "template.py"
+code = (here / template).read_text(encoding="utf-8")
 (out / "train_main.py").write_text(
     code.replace("__CONFIG__", repr(config)), encoding="utf-8"
 )
