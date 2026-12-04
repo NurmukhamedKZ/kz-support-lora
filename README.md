@@ -4,6 +4,8 @@
 
 **Главный результат:** Qwen3-4B + LoRA даёт **93,7% exact match** на 300 синтетических тестовых примерах против 25,0% у той же модели без обучения и 43,3% с 7 примерами в промпте. Модель-учитель (Claude) даёт 97,3%.
 
+Адаптер на Hugging Face: [NurekeKZ/kz-support-lora-qwen3-4b](https://huggingface.co/NurekeKZ/kz-support-lora-qwen3-4b).
+
 Это учебный проект с **офлайн-оценкой**. WhatsApp-агент бюро, по схеме которого он сделан, работал в проде, но дообученная модель туда не выкатывалась.
 
 ## Задача
@@ -114,7 +116,7 @@ python kaggle_runs/make.py train
 kaggle kernels push -p kaggle_runs/train --accelerator NvidiaTeslaT4
 
 # демо с инструментами-заглушками
-uv run --extra demo python -m kz_support_lora.demo --adapter <папка адаптера>
+uv run --extra demo python -m kz_support_lora.demo --adapter NurekeKZ/kz-support-lora-qwen3-4b
 ```
 
 ## Структура
