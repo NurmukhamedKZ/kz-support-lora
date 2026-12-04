@@ -15,11 +15,15 @@ from kz_support_lora.metrics import score
 from kz_support_lora.parsing import parse
 
 TEST = Path("data/synth/test.jsonl")
+TUNED_4B = "results/train/qwen4b_lora/answers.jsonl"
+TUNED_1P7B = "results/qwen1p7b/qwen1p7b/answers.jsonl"
+NO_SWAP = "results/noswap/noswap/answers.jsonl"
 # (подпись, файл, вход: полный промпт со схемами или короткий)
 MAIN = [
     ("Qwen3-4B, без примеров", "results/kaggle/qwen4b.jsonl", "полный"),
     ("Qwen3-4B, 7 примеров в промпте", "results/kaggle/qwen4b_fewshot.jsonl", "полный"),
     ("Qwen3-1.7B, без примеров", "results/kaggle/qwen1.7b.jsonl", "полный"),
+    ("Llama-3.1-KazLLM-1.0-8B, без примеров", "results/kazllm/kazllm/answers.jsonl", "полный"),
     ("Claude Sonnet 5.5 (учитель)", "results/claude.jsonl", "полный"),
     ("**Qwen3-4B + LoRA**", "results/train/qwen4b_lora/answers.jsonl", "короткий"),
     ("**Qwen3-1.7B + LoRA**", "results/qwen1p7b/qwen1p7b/answers.jsonl", "короткий"),
@@ -141,12 +145,12 @@ def tables() -> str:
         "",
     ]
     for label, path in (
-        ("Qwen3-4B + LoRA", MAIN[4][1]),
-        ("Qwen3-1.7B + LoRA", MAIN[5][1]),
+        ("Qwen3-4B + LoRA", TUNED_4B),
+        ("Qwen3-1.7B + LoRA", TUNED_1P7B),
     ):
         diff, low, high = paired_difference(teacher, path)
         gaps.append(f"- Claude − {label}: {diff:+.1f} [{low:+.1f}…{high:+.1f}]")
-    diff, low, high = paired_difference(MAIN[4][1], MAIN[6][1])
+    diff, low, high = paired_difference(TUNED_4B, NO_SWAP)
     gaps.append(
         f"- Замена букв (с заменой − без): {diff:+.1f} [{low:+.1f}…{high:+.1f}]"
     )

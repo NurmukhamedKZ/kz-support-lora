@@ -1,0 +1,818 @@
+{
+ "all": {
+  "n": 300,
+  "calls": 133,
+  "metrics": {
+   "exact_match": 0.25666666666666665,
+   "tool_accuracy": 0.43333333333333335,
+   "tool_macro_f1": 0.45545181441764565,
+   "argument_f1": 0.4890282131661442,
+   "valid_call_rate": 0.7293233082706767,
+   "invented_rate": 0.3308270676691729
+  },
+  "intervals": {
+   "exact_match": [
+    0.20666666666666667,
+    0.30666666666666664
+   ],
+   "tool_accuracy": [
+    0.37666666666666665,
+    0.49
+   ],
+   "tool_macro_f1": [
+    0.3868886205004953,
+    0.5116667599499926
+   ],
+   "argument_f1": [
+    0.41496598639455784,
+    0.5491803278688525
+   ],
+   "valid_call_rate": [
+    0.6507936507936508,
+    0.8048780487804879
+   ],
+   "invented_rate": [
+    0.2558139534883721,
+    0.41304347826086957
+   ]
+  },
+  "fields": {
+   ".arguments": {
+    "f1": 0.0,
+    "n": 0
+   },
+   "calculate_quote.apostille_count": {
+    "f1": 0.25,
+    "n": 7
+   },
+   "calculate_quote.deadline": {
+    "f1": 0.0,
+    "n": 0
+   },
+   "calculate_quote.items": {
+    "f1": 0.0916030534351145,
+    "n": 103
+   },
+   "calculate_quote.notary_count": {
+    "f1": 0.0,
+    "n": 8
+   },
+   "calculate_quote.poor_scan": {
+    "f1": 0.0,
+    "n": 9
+   },
+   "calculate_quote.urgency": {
+    "f1": 0.0,
+    "n": 20
+   },
+   "create_order.brief": {
+    "f1": 0.9024390243902439,
+    "n": 45
+   },
+   "create_order.client_name": {
+    "f1": 0.3111111111111111,
+    "n": 9
+   },
+   "create_order.deadline": {
+    "f1": 0.043478260869565216,
+    "n": 9
+   },
+   "create_order.file_indexes": {
+    "f1": 0.92,
+    "n": 54
+   },
+   "create_order.source_lang": {
+    "f1": 0.8888888888888888,
+    "n": 45
+   },
+   "create_order.target_lang": {
+    "f1": 0.8888888888888888,
+    "n": 45
+   },
+   "create_order.title": {
+    "f1": 0.8888888888888888,
+    "n": 45
+   },
+   "create_order.volume": {
+    "f1": 0.34782608695652173,
+    "n": 9
+   },
+   "create_order.volume_unit": {
+    "f1": 0.34782608695652173,
+    "n": 9
+   },
+   "escalate_to_manager.reason": {
+    "f1": 0.40816326530612246,
+    "n": 33
+   },
+   "update_order.apostille_count": {
+    "f1": 0.0,
+    "n": 0
+   },
+   "update_order.brief": {
+    "f1": 0.0,
+    "n": 14
+   },
+   "update_order.deadline": {
+    "f1": 0.0,
+    "n": 15
+   },
+   "update_order.notary_count": {
+    "f1": 0.0,
+    "n": 0
+   },
+   "update_order.poor_scan": {
+    "f1": 0.0,
+    "n": 0
+   },
+   "update_order.source_lang": {
+    "f1": 0.0,
+    "n": 0
+   },
+   "update_order.target_lang": {
+    "f1": 0.0,
+    "n": 7
+   },
+   "update_order.title": {
+    "f1": 0.0,
+    "n": 0
+   },
+   "update_order.urgency": {
+    "f1": 0.0,
+    "n": 0
+   },
+   "update_order.volume": {
+    "f1": 0.15384615384615385,
+    "n": 7
+   },
+   "update_order.volume_unit": {
+    "f1": 0.15384615384615385,
+    "n": 7
+   }
+  }
+ },
+ "mixed": {
+  "n": 60,
+  "calls": 26,
+  "metrics": {
+   "exact_match": 0.23333333333333334,
+   "tool_accuracy": 0.48333333333333334,
+   "tool_macro_f1": 0.4590752242926156,
+   "argument_f1": 0.5472636815920398,
+   "valid_call_rate": 0.8461538461538461,
+   "invented_rate": 0.38461538461538464
+  },
+  "intervals": {
+   "exact_match": [
+    0.13333333333333333,
+    0.3333333333333333
+   ],
+   "tool_accuracy": [
+    0.36666666666666664,
+    0.6
+   ],
+   "tool_macro_f1": [
+    0.3494617770479839,
+    0.5352907961603613
+   ],
+   "argument_f1": [
+    0.3609022556390977,
+    0.6584362139917695
+   ],
+   "valid_call_rate": [
+    0.7,
+    0.9642857142857143
+   ],
+   "invented_rate": [
+    0.2,
+    0.5833333333333334
+   ]
+  },
+  "fields": {
+   ".arguments": {
+    "f1": 0.0,
+    "n": 0
+   },
+   "calculate_quote.apostille_count": {
+    "f1": 0.0,
+    "n": 2
+   },
+   "calculate_quote.items": {
+    "f1": 0.07142857142857142,
+    "n": 22
+   },
+   "calculate_quote.notary_count": {
+    "f1": 0.0,
+    "n": 2
+   },
+   "calculate_quote.poor_scan": {
+    "f1": 0.0,
+    "n": 1
+   },
+   "calculate_quote.urgency": {
+    "f1": 0.0,
+    "n": 5
+   },
+   "create_order.brief": {
+    "f1": 1.0,
+    "n": 9
+   },
+   "create_order.client_name": {
+    "f1": 0.5454545454545454,
+    "n": 3
+   },
+   "create_order.deadline": {
+    "f1": 0.2,
+    "n": 1
+   },
+   "create_order.file_indexes": {
+    "f1": 1.0,
+    "n": 10
+   },
+   "create_order.source_lang": {
+    "f1": 0.9411764705882353,
+    "n": 9
+   },
+   "create_order.target_lang": {
+    "f1": 0.9411764705882353,
+    "n": 9
+   },
+   "create_order.title": {
+    "f1": 0.9411764705882353,
+    "n": 9
+   },
+   "create_order.volume": {
+    "f1": 0.5,
+    "n": 3
+   },
+   "create_order.volume_unit": {
+    "f1": 0.5,
+    "n": 3
+   },
+   "escalate_to_manager.reason": {
+    "f1": 0.2,
+    "n": 7
+   },
+   "update_order.brief": {
+    "f1": 0.0,
+    "n": 5
+   },
+   "update_order.deadline": {
+    "f1": 0.0,
+    "n": 3
+   },
+   "update_order.source_lang": {
+    "f1": 0.0,
+    "n": 0
+   },
+   "update_order.target_lang": {
+    "f1": 0.0,
+    "n": 1
+   },
+   "update_order.title": {
+    "f1": 0.0,
+    "n": 0
+   },
+   "update_order.volume": {
+    "f1": 0.0,
+    "n": 1
+   },
+   "update_order.volume_unit": {
+    "f1": 0.0,
+    "n": 1
+   }
+  }
+ },
+ "latin": {
+  "n": 60,
+  "calls": 30,
+  "metrics": {
+   "exact_match": 0.15,
+   "tool_accuracy": 0.3,
+   "tool_macro_f1": 0.2795454545454546,
+   "argument_f1": 0.46236559139784944,
+   "valid_call_rate": 0.7,
+   "invented_rate": 0.26666666666666666
+  },
+  "intervals": {
+   "exact_match": [
+    0.06666666666666667,
+    0.25
+   ],
+   "tool_accuracy": [
+    0.18333333333333332,
+    0.4166666666666667
+   ],
+   "tool_macro_f1": [
+    0.17152487129152932,
+    0.3773084886128365
+   ],
+   "argument_f1": [
+    0.2689075630252101,
+    0.5962264150943396
+   ],
+   "valid_call_rate": [
+    0.5217391304347826,
+    0.8620689655172413
+   ],
+   "invented_rate": [
+    0.12,
+    0.42857142857142855
+   ]
+  },
+  "fields": {
+   ".arguments": {
+    "f1": 0.0,
+    "n": 0
+   },
+   "calculate_quote.apostille_count": {
+    "f1": 0.0,
+    "n": 2
+   },
+   "calculate_quote.items": {
+    "f1": 0.08333333333333333,
+    "n": 18
+   },
+   "calculate_quote.notary_count": {
+    "f1": 0.0,
+    "n": 2
+   },
+   "calculate_quote.poor_scan": {
+    "f1": 0.0,
+    "n": 1
+   },
+   "calculate_quote.urgency": {
+    "f1": 0.0,
+    "n": 2
+   },
+   "create_order.brief": {
+    "f1": 0.875,
+    "n": 9
+   },
+   "create_order.client_name": {
+    "f1": 0.2222222222222222,
+    "n": 2
+   },
+   "create_order.deadline": {
+    "f1": 0.0,
+    "n": 1
+   },
+   "create_order.file_indexes": {
+    "f1": 0.8888888888888888,
+    "n": 10
+   },
+   "create_order.source_lang": {
+    "f1": 0.875,
+    "n": 9
+   },
+   "create_order.target_lang": {
+    "f1": 0.875,
+    "n": 9
+   },
+   "create_order.title": {
+    "f1": 0.875,
+    "n": 9
+   },
+   "create_order.volume": {
+    "f1": 0.4444444444444444,
+    "n": 2
+   },
+   "create_order.volume_unit": {
+    "f1": 0.4444444444444444,
+    "n": 2
+   },
+   "escalate_to_manager.reason": {
+    "f1": 0.18181818181818182,
+    "n": 6
+   },
+   "update_order.brief": {
+    "f1": 0.0,
+    "n": 2
+   },
+   "update_order.deadline": {
+    "f1": 0.0,
+    "n": 4
+   },
+   "update_order.source_lang": {
+    "f1": 0.0,
+    "n": 0
+   },
+   "update_order.target_lang": {
+    "f1": 0.0,
+    "n": 0
+   },
+   "update_order.title": {
+    "f1": 0.0,
+    "n": 0
+   },
+   "update_order.volume": {
+    "f1": 0.0,
+    "n": 2
+   },
+   "update_order.volume_unit": {
+    "f1": 0.0,
+    "n": 2
+   }
+  }
+ },
+ "ru": {
+  "n": 60,
+  "calls": 23,
+  "metrics": {
+   "exact_match": 0.2833333333333333,
+   "tool_accuracy": 0.4666666666666667,
+   "tool_macro_f1": 0.34823171504626693,
+   "argument_f1": 0.56,
+   "valid_call_rate": 0.6521739130434783,
+   "invented_rate": 0.391304347826087
+  },
+  "intervals": {
+   "exact_match": [
+    0.16666666666666666,
+    0.4
+   ],
+   "tool_accuracy": [
+    0.3333333333333333,
+    0.6
+   ],
+   "tool_macro_f1": [
+    0.2586243386243386,
+    0.4309868875086266
+   ],
+   "argument_f1": [
+    0.422360248447205,
+    0.6460481099656358
+   ],
+   "valid_call_rate": [
+    0.45454545454545453,
+    0.8461538461538461
+   ],
+   "invented_rate": [
+    0.2,
+    0.6
+   ]
+  },
+  "fields": {
+   ".arguments": {
+    "f1": 0.0,
+    "n": 0
+   },
+   "calculate_quote.items": {
+    "f1": 0.13793103448275862,
+    "n": 24
+   },
+   "calculate_quote.poor_scan": {
+    "f1": 0.0,
+    "n": 4
+   },
+   "calculate_quote.urgency": {
+    "f1": 0.0,
+    "n": 7
+   },
+   "create_order.brief": {
+    "f1": 1.0,
+    "n": 9
+   },
+   "create_order.client_name": {
+    "f1": 0.36363636363636365,
+    "n": 2
+   },
+   "create_order.deadline": {
+    "f1": 0.0,
+    "n": 2
+   },
+   "create_order.file_indexes": {
+    "f1": 1.0,
+    "n": 11
+   },
+   "create_order.source_lang": {
+    "f1": 1.0,
+    "n": 9
+   },
+   "create_order.target_lang": {
+    "f1": 1.0,
+    "n": 9
+   },
+   "create_order.title": {
+    "f1": 1.0,
+    "n": 9
+   },
+   "create_order.volume": {
+    "f1": 0.2,
+    "n": 1
+   },
+   "create_order.volume_unit": {
+    "f1": 0.2,
+    "n": 1
+   },
+   "escalate_to_manager.reason": {
+    "f1": 0.6,
+    "n": 7
+   },
+   "update_order.brief": {
+    "f1": 0.0,
+    "n": 3
+   },
+   "update_order.deadline": {
+    "f1": 0.0,
+    "n": 2
+   },
+   "update_order.target_lang": {
+    "f1": 0.0,
+    "n": 1
+   },
+   "update_order.volume": {
+    "f1": 0.0,
+    "n": 1
+   },
+   "update_order.volume_unit": {
+    "f1": 0.0,
+    "n": 1
+   }
+  }
+ },
+ "kk": {
+  "n": 60,
+  "calls": 25,
+  "metrics": {
+   "exact_match": 0.3,
+   "tool_accuracy": 0.4666666666666667,
+   "tool_macro_f1": 0.520370147890962,
+   "argument_f1": 0.43243243243243246,
+   "valid_call_rate": 0.68,
+   "invented_rate": 0.36
+  },
+  "intervals": {
+   "exact_match": [
+    0.18333333333333332,
+    0.4166666666666667
+   ],
+   "tool_accuracy": [
+    0.35,
+    0.5833333333333334
+   ],
+   "tool_macro_f1": [
+    0.33825535051950145,
+    0.6446815089672232
+   ],
+   "argument_f1": [
+    0.24324324324324326,
+    0.5686274509803921
+   ],
+   "valid_call_rate": [
+    0.5,
+    0.8571428571428571
+   ],
+   "invented_rate": [
+    0.17857142857142858,
+    0.5666666666666667
+   ]
+  },
+  "fields": {
+   ".arguments": {
+    "f1": 0.0,
+    "n": 0
+   },
+   "calculate_quote.apostille_count": {
+    "f1": 0.0,
+    "n": 1
+   },
+   "calculate_quote.items": {
+    "f1": 0.08,
+    "n": 20
+   },
+   "calculate_quote.notary_count": {
+    "f1": 0.0,
+    "n": 3
+   },
+   "calculate_quote.poor_scan": {
+    "f1": 0.0,
+    "n": 2
+   },
+   "calculate_quote.urgency": {
+    "f1": 0.0,
+    "n": 2
+   },
+   "create_order.brief": {
+    "f1": 0.8,
+    "n": 9
+   },
+   "create_order.client_name": {
+    "f1": 0.2857142857142857,
+    "n": 1
+   },
+   "create_order.deadline": {
+    "f1": 0.0,
+    "n": 2
+   },
+   "create_order.file_indexes": {
+    "f1": 0.8421052631578947,
+    "n": 11
+   },
+   "create_order.source_lang": {
+    "f1": 0.8,
+    "n": 9
+   },
+   "create_order.target_lang": {
+    "f1": 0.8,
+    "n": 9
+   },
+   "create_order.title": {
+    "f1": 0.8,
+    "n": 9
+   },
+   "create_order.volume": {
+    "f1": 0.25,
+    "n": 2
+   },
+   "create_order.volume_unit": {
+    "f1": 0.25,
+    "n": 2
+   },
+   "escalate_to_manager.reason": {
+    "f1": 0.5,
+    "n": 6
+   },
+   "update_order.apostille_count": {
+    "f1": 0.0,
+    "n": 0
+   },
+   "update_order.brief": {
+    "f1": 0.0,
+    "n": 2
+   },
+   "update_order.deadline": {
+    "f1": 0.0,
+    "n": 3
+   },
+   "update_order.notary_count": {
+    "f1": 0.0,
+    "n": 0
+   },
+   "update_order.poor_scan": {
+    "f1": 0.0,
+    "n": 0
+   },
+   "update_order.source_lang": {
+    "f1": 0.0,
+    "n": 0
+   },
+   "update_order.target_lang": {
+    "f1": 0.0,
+    "n": 2
+   },
+   "update_order.title": {
+    "f1": 0.0,
+    "n": 0
+   },
+   "update_order.urgency": {
+    "f1": 0.0,
+    "n": 0
+   },
+   "update_order.volume": {
+    "f1": 0.5,
+    "n": 2
+   },
+   "update_order.volume_unit": {
+    "f1": 0.5,
+    "n": 2
+   }
+  }
+ },
+ "kk_ru_letters": {
+  "n": 60,
+  "calls": 29,
+  "metrics": {
+   "exact_match": 0.31666666666666665,
+   "tool_accuracy": 0.45,
+   "tool_macro_f1": 0.5164451827242524,
+   "argument_f1": 0.43243243243243246,
+   "valid_call_rate": 0.7586206896551724,
+   "invented_rate": 0.27586206896551724
+  },
+  "intervals": {
+   "exact_match": [
+    0.2,
+    0.43333333333333335
+   ],
+   "tool_accuracy": [
+    0.31666666666666665,
+    0.5666666666666667
+   ],
+   "tool_macro_f1": [
+    0.37843833185448095,
+    0.6073311184939092
+   ],
+   "argument_f1": [
+    0.24161073825503357,
+    0.5725190839694656
+   ],
+   "valid_call_rate": [
+    0.59375,
+    0.9090909090909091
+   ],
+   "invented_rate": [
+    0.12121212121212122,
+    0.45161290322580644
+   ]
+  },
+  "fields": {
+   ".arguments": {
+    "f1": 0.0,
+    "n": 0
+   },
+   "calculate_quote.apostille_count": {
+    "f1": 0.6666666666666666,
+    "n": 2
+   },
+   "calculate_quote.deadline": {
+    "f1": 0.0,
+    "n": 0
+   },
+   "calculate_quote.items": {
+    "f1": 0.08,
+    "n": 19
+   },
+   "calculate_quote.notary_count": {
+    "f1": 0.0,
+    "n": 1
+   },
+   "calculate_quote.poor_scan": {
+    "f1": 0.0,
+    "n": 1
+   },
+   "calculate_quote.urgency": {
+    "f1": 0.0,
+    "n": 4
+   },
+   "create_order.brief": {
+    "f1": 0.8,
+    "n": 9
+   },
+   "create_order.client_name": {
+    "f1": 0.0,
+    "n": 1
+   },
+   "create_order.deadline": {
+    "f1": 0.0,
+    "n": 3
+   },
+   "create_order.file_indexes": {
+    "f1": 0.8571428571428571,
+    "n": 12
+   },
+   "create_order.source_lang": {
+    "f1": 0.8,
+    "n": 9
+   },
+   "create_order.target_lang": {
+    "f1": 0.8,
+    "n": 9
+   },
+   "create_order.title": {
+    "f1": 0.8,
+    "n": 9
+   },
+   "create_order.volume": {
+    "f1": 0.2857142857142857,
+    "n": 1
+   },
+   "create_order.volume_unit": {
+    "f1": 0.2857142857142857,
+    "n": 1
+   },
+   "escalate_to_manager.reason": {
+    "f1": 0.6,
+    "n": 7
+   },
+   "update_order.brief": {
+    "f1": 0.0,
+    "n": 2
+   },
+   "update_order.deadline": {
+    "f1": 0.0,
+    "n": 3
+   },
+   "update_order.source_lang": {
+    "f1": 0.0,
+    "n": 0
+   },
+   "update_order.target_lang": {
+    "f1": 0.0,
+    "n": 3
+   },
+   "update_order.title": {
+    "f1": 0.0,
+    "n": 0
+   },
+   "update_order.volume": {
+    "f1": 0.0,
+    "n": 1
+   },
+   "update_order.volume_unit": {
+    "f1": 0.0,
+    "n": 1
+   }
+  }
+ }
+}
