@@ -30,6 +30,8 @@ subprocess.run(
 os.chdir("/tmp/repo")
 subprocess.run(["git", "log", "--oneline", "-1"], check=True)
 run("-m", "pip", "install", "-q", "vllm", "peft", "jsonschema")
+# В образе Kaggle старый torchao: peft с ним не загружается, а нам он не нужен.
+run("-m", "pip", "uninstall", "-q", "-y", "torchao")
 os.environ["PYTHONPATH"] = "src"
 os.environ["CUDA_VISIBLE_DEVICES"] = "0"
 
