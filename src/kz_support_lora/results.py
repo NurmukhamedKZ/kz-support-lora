@@ -23,7 +23,11 @@ MAIN = [
     ("Qwen3-4B, без примеров", "results/kaggle/qwen4b.jsonl", "полный"),
     ("Qwen3-4B, 7 примеров в промпте", "results/kaggle/qwen4b_fewshot.jsonl", "полный"),
     ("Qwen3-1.7B, без примеров", "results/kaggle/qwen1.7b.jsonl", "полный"),
-    ("Llama-3.1-KazLLM-1.0-8B, без примеров", "results/kazllm/kazllm/answers.jsonl", "полный"),
+    (
+        "Llama-3.1-KazLLM-1.0-8B, без примеров",
+        "results/kazllm/kazllm/answers.jsonl",
+        "полный",
+    ),
     ("Claude Sonnet 5.5 (учитель)", "results/claude.jsonl", "полный"),
     ("**Qwen3-4B + LoRA**", "results/train/qwen4b_lora/answers.jsonl", "короткий"),
     ("**Qwen3-1.7B + LoRA**", "results/qwen1p7b/qwen1p7b/answers.jsonl", "короткий"),
