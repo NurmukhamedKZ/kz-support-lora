@@ -37,3 +37,7 @@ results/*/*/adapter*
 results/*/mlflow.db
 results/*/*.log
 results/kaggle/*.log
+
+# Private planning notes, local only
+SPEC.md
+SPEC_pharmacy.md

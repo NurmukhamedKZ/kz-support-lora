@@ -128,7 +128,6 @@ uv run --extra demo python -m kz_support_lora.demo --adapter <папка ада�
 | `train.py`, `infer.py`, `evaluate.py`, `results.py` | обучение, замер, таблицы |
 | `kaggle_runs/` | запуск на Kaggle |
 | `data/`, `results/` | данные и сырые ответы моделей |
-| [SPEC.md](SPEC.md) | замысел и все решения по ходу |
 
 ## Что дальше
 
