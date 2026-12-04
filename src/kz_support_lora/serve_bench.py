@@ -18,12 +18,50 @@ from kz_support_lora.tools import TOOLS
 
 WARMUP = 5
 
+# XGrammar требует ключи объекта в порядке из схемы, а модель училась писать их в
+# другом порядке (canonicalize ставит значения по умолчанию первыми). Для JSON
+# порядок не важен, поэтому в грамматике свойства переставлены, схема та же.
+TRAINING_ORDER = {
+    "calculate_quote": [
+        "urgency",
+        "notary_count",
+        "apostille_count",
+        "poor_scan",
+        "items",
+    ],
+    "create_order": [
+        "deadline",
+        "volume",
+        "volume_unit",
+        "client_name",
+        "title",
+        "source_lang",
+        "target_lang",
+        "file_indexes",
+        "brief",
+    ],
+}
 
-def structural_tag() -> dict:
+
+def grammar_parameters(tool: dict) -> dict:
+    """Схема инструмента со свойствами в порядке обучающих ответов."""
+    function = tool["function"]
+    parameters = function["parameters"]
+    order = TRAINING_ORDER.get(function["name"])
+    if order is None:
+        return parameters
+    properties = parameters["properties"]
+    assert sorted(order) == sorted(properties), function["name"]
+    return {**parameters, "properties": {key: properties[key] for key in order}}
+
+
+def structural_tag(open_id: int, close_id: int) -> dict:
     """Формат XGrammar: текст свободен, а после токена `<tool_call>` — ровно один
     вызов по схеме одного из инструментов.
 
     Триггер по токену, а не по тексту: у Qwen3 `<tool_call>` — отдельный токен.
+    Токены задаются номерами: vLLM проверяет тег без токенизатора и строки
+    "<tool_call>" разобрать не может.
     """
     calls = [
         {
@@ -33,7 +71,7 @@ def structural_tag() -> dict:
                     "type": "const_string",
                     "value": f'\n{{"name": "{t["function"]["name"]}", "arguments": ',
                 },
-                {"type": "json_schema", "json_schema": t["function"]["parameters"]},
+                {"type": "json_schema", "json_schema": grammar_parameters(t)},
                 {"type": "const_string", "value": "}\n"},
             ],
         }
@@ -43,18 +81,24 @@ def structural_tag() -> dict:
         "type": "structural_tag",
         "format": {
             "type": "token_triggered_tags",
-            "trigger_tokens": ["<tool_call>"],
+            "trigger_tokens": [open_id],
             "tags": [
                 {
                     "type": "tag",
-                    "begin": {"type": "token", "token": "<tool_call>"},
+                    "begin": {"type": "token", "token": open_id},
                     "content": {"type": "or", "elements": calls},
-                    "end": {"type": "token", "token": "</tool_call>"},
+                    "end": {"type": "token", "token": close_id},
                 }
             ],
             "stop_after_first": True,
         },
     }
+
+
+def _tool_call_ids(tokenizer) -> tuple[int, int]:
+    return tuple(
+        tokenizer.convert_tokens_to_ids(t) for t in ("<tool_call>", "</tool_call>")
+    )
 
 
 def latency_summary(seconds: list[float]) -> dict:
@@ -94,7 +138,7 @@ def bench(model: str, test: Path, out: Path, constrained: bool, limit: int | Non
     extra = {}
     if constrained:
         extra["structured_outputs"] = StructuredOutputsParams(
-            structural_tag=json.dumps(structural_tag())
+            structural_tag=json.dumps(structural_tag(*_tool_call_ids(tokenizer)))
         )
     params = vllm.SamplingParams(temperature=0, max_tokens=MAX_NEW_TOKENS, **extra)
     llm = vllm.LLM(
