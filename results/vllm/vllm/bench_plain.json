@@ -1,0 +1,10 @@
+{
+ "mode": "plain",
+ "n": 300,
+ "p50_s": 2.609,
+ "p95_s": 5.078,
+ "batch_requests_per_s": 5.23,
+ "input_tokens_median": 168.0,
+ "output_tokens_mean": 52.1,
+ "vllm": "0.34.0"
+}

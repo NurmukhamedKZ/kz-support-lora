@@ -5,6 +5,7 @@ uv run python -m kz_support_lora.results --readme   # заменить блок 
 """
 
 import argparse
+import json
 import random
 import statistics
 from pathlib import Path
@@ -58,6 +59,15 @@ METRICS = [
 ]
 BOOT = 2000
 
+# Цены на 2026-12-04. T4: g4dn.xlarge on-demand, us-east-1 (сторонние агрегаторы).
+T4_USD_PER_HOUR = 0.526
+# Claude Sonnet 5.5, $ за 1M токенов: вход, чтение из кэша, выход.
+CLAUDE_INPUT, CLAUDE_CACHED, CLAUDE_OUTPUT = 2.0, 0.1, 10.0
+# Оценка по токенизатору Qwen на запросах теста (не счётчик Anthropic): весь вход,
+# его постоянная часть (правила, прайс, схемы), выход.
+CLAUDE_TOKENS, CLAUDE_STATIC_TOKENS, CLAUDE_OUTPUT_TOKENS = 3416, 3259, 62
+VLLM_DIR = Path("results/vllm/vllm")
+
 
 def pct(value) -> str:
     return "—" if value is None else f"{value:.1%}"
@@ -93,6 +103,78 @@ def paired_difference(first: str, second: str) -> tuple[float, float, float]:
         sum(rng.choices(diffs, k=len(diffs))) / len(diffs) for _ in range(5000)
     )
     return 100 * sum(diffs) / len(diffs), 100 * boots[125], 100 * boots[4875]
+
+
+def costs_per_1000(mean_seconds: float, batch_rps: float) -> dict[str, float]:
+    """$ за 1000 запросов: свой T4 (две загрузки) и Claude (без кэша и с кэшем)."""
+    claude_output = CLAUDE_OUTPUT_TOKENS * CLAUDE_OUTPUT
+    dynamic = CLAUDE_TOKENS - CLAUDE_STATIC_TOKENS
+    return {
+        "t4_batched": 1000 / batch_rps / 3600 * T4_USD_PER_HOUR,
+        "t4_one_by_one": 1000 * mean_seconds / 3600 * T4_USD_PER_HOUR,
+        "claude": 1000 * (CLAUDE_TOKENS * CLAUDE_INPUT + claude_output) / 1e6,
+        "claude_cached": 1000
+        * (
+            CLAUDE_STATIC_TOKENS * CLAUDE_CACHED
+            + dynamic * CLAUDE_INPUT
+            + claude_output
+        )
+        / 1e6,
+    }
+
+
+def break_even_note(monthly: float, api_per_1000: float) -> str:
+    """При каком числе запросов в месяц свой сервер дешевле API."""
+    thousands = monthly / api_per_1000
+    return (
+        f"Свой сервер с T4 стоит около ${monthly:.0f} в месяц независимо от нагрузки: "
+        "он окупается против Claude с кэшем только примерно от "
+        f"{thousands:.0f} тыс. запросов в месяц."
+    )
+
+
+def serving() -> list[str]:
+    """Задержка, пропускная способность, constrained decoding и цена."""
+    if not (VLLM_DIR / "bench_plain.json").exists():
+        return []
+    lines = [
+        "",
+        "Обученная Qwen3-4B на vLLM (одна T4, float16, адаптер влит в веса):",
+        "",
+        "| Режим | Exact match | валидный вызов | p50, с | p95, с | запросов/с |",
+        "|---|---|---|---|---|---|",
+    ]
+    for mode, label in (
+        ("plain", "без ограничений"),
+        ("constrained", "constrained decoding"),
+    ):
+        bench = json.loads((VLLM_DIR / f"bench_{mode}.json").read_text())
+        total = report(str(VLLM_DIR / f"answers_{mode}.jsonl"))[0]["all"]
+        lines.append(
+            f"| {label} | {cell(total, 'exact_match')} | "
+            f"{pct(total['metrics']['valid_call_rate'])} | {bench['p50_s']:.1f} | "
+            f"{bench['p95_s']:.1f} | {bench['batch_requests_per_s']:.1f} |"
+        )
+    plain = json.loads((VLLM_DIR / "bench_plain.json").read_text())
+    mean = statistics.mean(
+        r["seconds"] for r in read_jsonl(VLLM_DIR / "answers_plain.jsonl")
+    )
+    cost = costs_per_1000(mean, plain["batch_requests_per_s"])
+    monthly = T4_USD_PER_HOUR * 730
+    lines += [
+        "",
+        "Цена за 1000 запросов:",
+        "",
+        "| Вариант | $ |",
+        "|---|---|",
+        f"| Свой T4, запросы пачкой (полная загрузка) | {cost['t4_batched']:.3f} |",
+        f"| Свой T4, запросы по одному | {cost['t4_one_by_one']:.2f} |",
+        f"| Claude Sonnet 5.5, без кэша промпта | {cost['claude']:.2f} |",
+        f"| Claude Sonnet 5.5, с кэшем постоянной части | {cost['claude_cached']:.2f} |",
+        "",
+        break_even_note(monthly, cost["claude_cached"]),
+    ]
+    return lines
 
 
 def tables() -> str:
@@ -158,7 +240,7 @@ def tables() -> str:
     gaps.append(
         f"- Замена букв (с заменой − без): {diff:+.1f} [{low:+.1f}…{high:+.1f}]"
     )
-    return "\n".join(lines + per_style + curve + gaps)
+    return "\n".join(lines + per_style + curve + gaps + serving())
 
 
 def main() -> None:

@@ -1,0 +1,10 @@
+{
+ "mode": "constrained",
+ "n": 300,
+ "p50_s": 2.634,
+ "p95_s": 5.099,
+ "batch_requests_per_s": 5.18,
+ "input_tokens_median": 168.0,
+ "output_tokens_mean": 51.9,
+ "vllm": "0.34.0"
+}
